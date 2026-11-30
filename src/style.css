@@ -1,0 +1,136 @@
+/*!all colours must be ok for colourblindness and/or have more accessible options clearly available!*/
+:root {
+    --primary-bg: rgb(236, 244, 236);
+    --seconday-bg: rgb(78, 135, 78);
+    --hover-bg: green;
+}
+
+
+ul {
+    list-style-type: none;
+    padding-inline-start: 0px;
+}
+
+li a {
+    text-decoration: none;
+    color: white;
+}
+
+li a:hover {
+    background-color: var(--hover-bg);
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+
+    background-color: var(--primary-bg);
+    
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.navbar {
+    background-color: var(--seconday-bg);
+    display: flex;
+    position: relative;
+    bottom: 7px;
+    right: 7px;
+    width: 101%;
+    color: white;
+}
+
+ul.navlinks {
+    list-style-type: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+ul.navlinks li a {
+    float: left;
+    display: block;
+    padding: 10px;
+}
+
+#footer {
+    background-color: var(--seconday-bg);
+    position: relative;
+    right: 7px;
+    top: 10px;
+    width: 101%;
+    text-align: center;
+    display: flex;
+    font-size: 10px;
+    color: white;
+}
+
+#footer ul {
+    list-style-type: none;
+}
+
+#footer #contact {
+    width: 40vw;
+}
+
+#footer #resources {
+    width: 40vw;
+}
+
+.sections {
+    margin-bottom: 10px;
+    clear: both;
+    flex-grow: 1;
+}
+
+#about-me {
+    display: flex;
+}
+
+#about-me div {
+    float: left;
+    border-radius: 5%;
+    padding: 15px;
+    margin: 5px;
+    text-align: center;
+}
+
+#about-me ul {
+    list-style-type: circle;
+}
+
+#about-me #profile-pic {
+    background-color: var(--hover-bg);
+    width: 15%;
+}
+#profile-pic img {
+    width: 80%;
+}
+
+#about-me #desc {
+    width: 65%;
+}
+
+#about-me #contact {
+    background-color: var(--hover-bg);
+    width: 15%;
+    padding: 5px;
+}
+
+#about-me #contact ul {
+    background-color: var(--seconday-bg);
+    padding: 15px;
+    border-radius: 5%;
+    height: 70%;
+}
+
+#about-me #contact li {
+    display: flex;
+}
+
+.icon {
+    width: 25px;
+    height: 25px;
+    padding: 5px;
+}
