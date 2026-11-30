@@ -22,6 +22,7 @@ li a:hover {
 
 body {
     font-family: 'Courier New', Courier, monospace;
+
     background-color: var(--primary-bg);
     
     display: flex;
@@ -95,9 +96,16 @@ ul.navlinks li a {
     text-align: center;
 }
 
+#about-me ul {
+    list-style-type: circle;
+}
+
 #about-me #profile-pic {
     background-color: var(--hover-bg);
-    width: 10%;
+    width: 15%;
+}
+#profile-pic img {
+    width: 80%;
 }
 
 #about-me #desc {
@@ -110,13 +118,14 @@ ul.navlinks li a {
     padding: 5px;
 }
 
-#about-me ul {
+#about-me #contact ul {
     background-color: var(--seconday-bg);
     padding: 15px;
     border-radius: 5%;
+    height: 70%;
 }
 
-#about-me li {
+#about-me #contact li {
     display: flex;
 }
 
