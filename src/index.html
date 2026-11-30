@@ -22,7 +22,7 @@
     
     <div class="sections">
         <div id="about-me"> <!--20%-->
-            <div id="profile-pic">
+            <div class="profile-pic">
                 <img src="../images/profile-pic.jpg">
             </div>
             <div id="desc">
@@ -77,6 +77,33 @@
 
         <div id="from-others"> <!--20%-->
             <h3>What I Learned From Others</h3>
+            <div class="talk-info">
+                <div class="profile-pic">
+                    <img src="">
+                </div>
+                <h4>Name</h4>
+                <h5>Topic</h5>
+                <p>start of description...</p>
+
+                <!-- Open the modal -->
+                <button class="modalBtn" onclick="openModal(1)">See More</button>
+
+                <!-- The Modal -->
+                <div id="talk1" class="modal">
+
+                    <!-- Modal content -->
+                    <div class="talk-info-expanded">
+                        <span class="close" onclick="closeModal(1)">&times;</span>
+                        <div class="profile-pic">
+                            <img src="">
+                        </div>
+                        <h4>Name</h4>
+                        <h5>Topic</h5>
+                        <p>Full description</p>
+                    </div>
+                </div>
+
+            </div>
             <!--
                 Reflect on at least four guest speakers, industry talks, employer events, or
                 professional engagement activities completed during the module.
