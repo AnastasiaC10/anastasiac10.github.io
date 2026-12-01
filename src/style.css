@@ -33,6 +33,14 @@ body {
     min-height: 100vh;
 }
 
+h1, h2, h3, h4, h5, h6 { /*make sure it's capitalized even if I forget*/
+    text-transform: capitalize;
+}
+
+h5 {
+    font-style: italic;
+}
+
 /* navbar */
 .navbar {
     background-color: rgb(var(--seconday-bg));
@@ -83,11 +91,32 @@ ul.navlinks li a {
     width: 40vw;
 }
 
-/* sections */
+/* general section rules */
 .sections {
     margin-bottom: 10px;
     clear: both;
     flex-grow: 1;
+}
+.sections .content {
+    float: left;
+    border-radius: var(--radius);
+    padding: 1vw; /*~15px at full screen*/
+    margin: .3vw; /*~5px at full screen*/
+    text-align: center;
+}
+
+#profile-pic {
+    background-color: rgb(var(--hover-bg));
+    width: 15%;
+}
+#profile-pic img {
+    width: 100%;
+}
+
+.icon {
+    width: 1.5vw;
+    height: 1.5vw;
+    padding: .3vw;
 }
 
 
@@ -96,26 +125,9 @@ ul.navlinks li a {
     display: flex;
 }
 
-#about-me div {
-    float: left;
-    border-radius: var(--radius);
-    padding: 15px;
-    margin: 5px;
-    text-align: center;
-}
-
 #about-me ul {
     list-style-type: circle;
 }
-
-#about-me .profile-pic {
-    background-color: rgb(var(--hover-bg));
-    width: 15%;
-}
-#profile-pic img {
-    width: 80%;
-}
-
 #about-me #desc {
     width: 65%;
 }
@@ -125,22 +137,14 @@ ul.navlinks li a {
     width: 15%;
     padding: 5px;
 }
-
 #about-me #contact ul {
     background-color: rgb(var(--seconday-bg));
     padding: 15px;
     border-radius: var(--radius);
     height: 70%;
 }
-
 #about-me #contact li {
     display: flex;
-}
-
-.icon {
-    width: 25px;
-    height: 25px;
-    padding: 5px;
 }
 
 /* learned from others */
@@ -161,9 +165,19 @@ ul.navlinks li a {
 .talk-info-expanded {
     background-color: rgb(var(--primary-bg));
     margin: 15% auto; /* centered */
-    padding: 20px;
-    border: 1px solid rgb(var(--hover-bg));
+    padding: 1.2vw; /*~20px*/
+    border: .06vw solid rgb(var(--hover-bg));
     border-radius: var(--radius);
+    width: 80%;
+
+    display: flex;
+}
+
+.talk-info-expanded div {
+    margin: 1vw;
+}
+
+.talk-info-expanded .talk-desc {
     width: 80%;
 }
 
@@ -177,7 +191,55 @@ ul.navlinks li a {
 
 .close:hover,
 .close:focus {
-    color: black;
+    color: rgb(var(--hover-bg));
     text-decoration: none;
     cursor: pointer;
+}
+
+/*grid of talks*/
+.row {
+    display: flex;
+    margin-left: 0%;
+    clear: after;
+}
+
+.talk-info {
+    display: flex;
+
+    width: 50%;
+    border: .15vw solid rgb(var(--hover-bg));
+    border-radius: var(--radius);
+    padding: .3vw;
+    margin: .3vw;
+
+    background-color: rgb(var(--seconday-bg));
+}
+
+.talk-info #profile-pic {
+    float: left;
+}
+
+.talk-info .content {
+    padding: .5vw; /*~15px at full screen*/
+    margin: .6vw; /*~10px at full screen*/
+}
+
+.talk-info div:nth-child(2) {
+    width: 80%;
+}
+
+.talk-info button:hover {
+    background-color: rgb(var(--seconday-bg));
+    cursor: pointer;
+    border: .05vw solid rgb(var(--hover-bg));
+}
+
+.talk-info button {
+    background-color: rgb(var(--hover-bg));
+
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+
+    border-radius: var(--radius);
+    border: .05vw solid rgb(var(--seconday-bg));
 }
