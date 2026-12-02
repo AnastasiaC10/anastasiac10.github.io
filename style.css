@@ -1,10 +1,15 @@
 /*!all colours must be ok for colourblindness and/or have more accessible options clearly available!*/
+
+/*variables*/
 :root {
-    --primary-bg: rgb(236, 244, 236);
-    --seconday-bg: rgb(78, 135, 78);
-    --hover-bg: green;
+    --primary-bg: 236, 244, 236;
+    --seconday-bg:78, 135, 78;
+    --hover-bg: 0, 128, 0; /*default green*/
+    --radius: 5%;
 }
 
+
+/*overall rules*/
 body {
     font-family: 'Courier New', Courier, monospace;
 
@@ -18,7 +23,6 @@ body {
     padding: 0;
 }
 
-
 ul {
     list-style-type: none;
     padding-inline-start: 0px;
@@ -28,13 +32,31 @@ li a {
     text-decoration: none;
     color: white;
 }
-
 li a:hover {
-    background-color: var(--hover-bg);
+    background-color: rgb(var(--hover-bg));
 }
 
+h1, h2, h3, h4, h5, h6 { /*make sure it's capitalized even if I forget*/
+    text-transform: capitalize;
+}
+
+h5 {
+    font-style: italic;
+}
+
+.icon {
+    width: 25px;
+    height: 25px;
+    padding: 5px;
+}
+.icon a {
+    text-decoration: none;
+    color: white;
+}
+
+/* navbar */
 .navbar {
-    background-color: var(--seconday-bg);
+    background-color: rgb(var(--seconday-bg));
     display: flex;
 
     position: sticky;
@@ -57,9 +79,9 @@ ul.navlinks li a {
     padding: 10px;
 }
 
+/* footer */
 #footer {
-    background-color: var(--seconday-bg);
-
+    background-color: rgb(var(--seconday-bg));
     position: relative;
     top: 10px;
 
@@ -83,6 +105,7 @@ ul.navlinks li a {
     width: 40vw;
 }
 
+/* general section rules */
 .sections {
     margin: 0.4vw; /*~8px, which is default for body*/
     
@@ -90,58 +113,149 @@ ul.navlinks li a {
     clear: both;
     flex-grow: 1;
 }
-
-#about-me {
-    display: flex;
+.sections .content {
+    float: left;
+    border-radius: var(--radius);
+    padding: 1vw; /*~15px at full screen*/
+    margin: .3vw; /*~5px at full screen*/
+    text-align: center;
 }
 
-#about-me div {
-    float: left;
-    border-radius: 5%;
-    padding: 15px;
-    margin: 5px;
-    text-align: center;
+#profile-pic {
+    background-color: rgb(var(--hover-bg));
+    width: 15%;
+}
+#profile-pic img {
+    width: 100%;
+}
+
+.icon {
+    width: 1.5vw;
+    height: 1.5vw;
+    padding: .3vw;
+}
+
+
+/* about me */
+#about-me {
+    display: flex;
 }
 
 #about-me ul {
     list-style-type: circle;
 }
-
-#about-me #profile-pic {
-    background-color: var(--hover-bg);
-    width: 15%;
-}
-#profile-pic img {
-    width: 80%;
-}
-
 #about-me #desc {
     width: 65%;
 }
 
 #about-me #contact {
-    background-color: var(--hover-bg);
+    background-color: rgb(var(--hover-bg));
     width: 15%;
     padding: 5px;
 }
-
 #about-me #contact ul {
-    background-color: var(--seconday-bg);
+    background-color: rgb(var(--seconday-bg));
     padding: 15px;
-    border-radius: 5%;
+    border-radius: var(--radius);
     height: 70%;
 }
-
 #about-me #contact li {
     display: flex;
 }
 
-.icon {
-    width: 25px;
-    height: 25px;
-    padding: 5px;
+/* learned from others */
+/* The Modal (background) */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgba(var(--seconday-bg), 0.5); /* transparent green overlay on the window */
 }
-.icon a {
+
+/* Modal Content/Box */
+.talk-info-expanded {
+    background-color: rgb(var(--primary-bg));
+    margin: 15% auto; /* centered */
+    padding: 1.2vw; /*~20px*/
+    border: .06vw solid rgb(var(--hover-bg));
+    border-radius: var(--radius);
+    width: 80%;
+
+    display: flex;
+}
+
+.talk-info-expanded div {
+    margin: 1vw;
+}
+
+.talk-info-expanded .talk-desc {
+    width: 80%;
+}
+
+/* The Close Button */
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: rgb(var(--hover-bg));
     text-decoration: none;
+    cursor: pointer;
+}
+
+/*grid of talks*/
+.row {
+    display: flex;
+    margin-left: 0%;
+    clear: after;
+}
+
+.talk-info {
+    display: flex;
+
+    width: 50%;
+    border: .15vw solid rgb(var(--hover-bg));
+    border-radius: var(--radius);
+    padding: .3vw;
+    margin: .3vw;
+
+    background-color: rgb(var(--seconday-bg));
+}
+
+.talk-info #profile-pic {
+    float: left;
+}
+
+.talk-info .content {
+    padding: .5vw; /*~15px at full screen*/
+    margin: .6vw; /*~10px at full screen*/
+}
+
+.talk-info div:nth-child(2) {
+    width: 80%;
+}
+
+.talk-info button:hover {
+    background-color: rgb(var(--seconday-bg));
+    cursor: pointer;
+    border: .05vw solid rgb(var(--hover-bg));
+}
+
+.talk-info button {
+    background-color: rgb(var(--hover-bg));
+
+    font-family: 'Courier New', Courier, monospace;
     color: white;
+
+    border-radius: var(--radius);
+    border: .05vw solid rgb(var(--seconday-bg));
 }
