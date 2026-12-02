@@ -1,5 +1,15 @@
 //make sure that any animations can be disable for reduced motion!
 
+function changeIcon() {
+    icon = document.getElementById("navIcon");
+    
+    if (icon.innerText == ":)") {
+        icon.innerText = ":D";
+    } else {
+        icon.innerText = ":)";
+    }
+}
+
 //learn from others section: pop out info
 function openModal(talkNum) {
     // Get the modal

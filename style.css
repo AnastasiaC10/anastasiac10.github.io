@@ -8,7 +8,21 @@
     --radius: 5%;
 }
 
+
 /*overall rules*/
+body {
+    font-family: 'Courier New', Courier, monospace;
+
+    background-color: var(--primary-bg);
+    
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+    margin: 0;
+    padding: 0;
+}
+
 ul {
     list-style-type: none;
     padding-inline-start: 0px;
@@ -18,19 +32,8 @@ li a {
     text-decoration: none;
     color: white;
 }
-
 li a:hover {
     background-color: rgb(var(--hover-bg));
-}
-
-body {
-    font-family: 'Courier New', Courier, monospace;
-
-    background-color: rgb(var(--primary-bg));
-    
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
 }
 
 h1, h2, h3, h4, h5, h6 { /*make sure it's capitalized even if I forget*/
@@ -41,14 +44,24 @@ h5 {
     font-style: italic;
 }
 
+.icon {
+    width: 25px;
+    height: 25px;
+    padding: 5px;
+}
+.icon a {
+    text-decoration: none;
+    color: white;
+}
+
 /* navbar */
 .navbar {
     background-color: rgb(var(--seconday-bg));
     display: flex;
-    position: relative;
-    bottom: 7px;
-    right: 7px;
-    width: 101%;
+
+    position: sticky;
+    top: 0;
+
     color: white;
 }
 
@@ -70,11 +83,12 @@ ul.navlinks li a {
 #footer {
     background-color: rgb(var(--seconday-bg));
     position: relative;
-    right: 7px;
     top: 10px;
-    width: 101%;
+
     text-align: center;
+
     display: flex;
+
     font-size: 10px;
     color: white;
 }
@@ -93,6 +107,8 @@ ul.navlinks li a {
 
 /* general section rules */
 .sections {
+    margin: 0.4vw; /*~8px, which is default for body*/
+    
     margin-bottom: 10px;
     clear: both;
     flex-grow: 1;
