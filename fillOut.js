@@ -2,7 +2,10 @@ loadData();
 
 async function loadData() {
     let talksData = {};
-    let beyonData = {};
+    let talksSection = document.getElementById("from-others").getElementsByClassName("grid")[0];
+
+    let beyondData = {};
+    let beyondSection = document.getElementById("beyond").getElementsByClassName("grid")[0];
 
     try {
         const response = await fetch("../jsons/talks.json");
@@ -18,35 +21,34 @@ async function loadData() {
         beyondData = {};
     }
 
-    fillOutTalks(talksData);
-    fillOutBeyond(beyondData);
+    fillOutGrid(talksData, talksSection);
+    fillOutGrid(beyondData, beyondSection);
 }
 
-function fillOutTalks(talksData) {
+function fillOutGrid(data, section) {
     //important bits
-    const talksSection = document.getElementById("from-others").getElementsByClassName("grid")[0];
-    const talksList = Object.keys(talksData).includes("talks") ? talksData.talks : ["No talks found"];
-    const numTalks = talksList.length;
+    const contentList = Object.keys(data).includes("content") ? data.content : ["No content found"];
+    const numTalks = contentList.length;
 
     const numRows = Math.ceil(numTalks/2);
 
-    if (numTalks == 1 && talksList[0] === "No talks found") { //if there aren't any talks
+    if (numTalks == 1 && contentList[0] === "No talks found") { //if there aren't any talks
         console.log("error: no talks found");
-        talksSection.innerHTML = "<p><b>Error</b>: " + talksList[0] + "</p>";
+        section.innerHTML = "<p><b>Error</b>: " + contentList[0] + "</p>";
     } else {
         for (let i = 0; i<numRows; i++) { //make rows
-            talksSection.innerHTML = talksSection.innerHTML + "<div class=\"row\"></div>";
+            section.innerHTML = section.innerHTML + "<div class=\"row\"></div>";
         }
 
-        let currentRow = talksSection.getElementsByClassName("row")[0];
+        let currentRow = section.getElementsByClassName("row")[0];
         
         for (let i = 0; i<numTalks; i++) { //put each talk in
-            let talk = talksList[i];
+            let talk = contentList[i];
 
-            let name = Object.keys(talksList[i]).includes("name") ? (talksList[i].name.length > 0 ? talksList[i].name : "No name given") : "Couldn't load name";
-            let topic = Object.keys(talksList[i]).includes("topic") ? (talksList[i].topic.length > 0 ? talksList[i].topic : "No topic given") : "Couldn't load topic";
-            let description = Object.keys(talksList[i]).includes("description") ? (talksList[i].description.length > 0 ? talksList[i].description : "No description given") : "Couldn't load description";
-            let image = Object.keys(talksList[i]).includes("image") ? talksList[i].image : "../images/";
+            let name = Object.keys(contentList[i]).includes("name") ? (contentList[i].name.length > 0 ? contentList[i].name : "No name given") : "Couldn't load name";
+            let topic = Object.keys(contentList[i]).includes("topic") ? (contentList[i].topic.length > 0 ? contentList[i].topic : "No topic given") : "Couldn't load topic";
+            let description = Object.keys(contentList[i]).includes("description") ? (contentList[i].description.length > 0 ? contentList[i].description : "No description given") : "Couldn't load description";
+            let image = Object.keys(contentList[i]).includes("image") ? contentList[i].image : "../images/";
 
             let startOfDiv = `
                 <div class="content" id="profile-pic">
@@ -82,7 +84,7 @@ function fillOutTalks(talksData) {
             currentRow.appendChild(smallInGrid);
 
             if ((i+1) % 2 == 0) { //move to the next row for the next talk
-                currentRow = talksSection.getElementsByClassName("row")[(i+1)/2];
+                currentRow = section.getElementsByClassName("row")[(i+1)/2];
             }
         }
     }
