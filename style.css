@@ -13,7 +13,7 @@
 body {
     font-family: 'Courier New', Courier, monospace;
 
-    background-color: var(--primary-bg);
+    background-color: rgb(var(--primary-bg));
     
     display: flex;
     flex-direction: column;
@@ -39,7 +39,6 @@ li a:hover {
 h1, h2, h3, h4, h5, h6 { /*make sure it's capitalized even if I forget*/
     text-transform: capitalize;
 }
-
 h5 {
     font-style: italic;
 }
@@ -177,6 +176,19 @@ ul.navlinks li a {
     border: .15vw dashed black;
 
     color: white;
+}
+
+#learn-more table {
+    position: relative;
+    left: 25%;
+}
+#learn-more td {
+    border-right: .15vw solid white;
+    padding-right: .6vw;
+    padding-left: .6vw;
+}
+#learn-more tr :nth-child(3) {
+    border: none; /*remove the line after the last value*/
 }
 
 
