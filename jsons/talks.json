@@ -1,0 +1,28 @@
+{
+    "talks": [
+        {
+            "name": "name",
+            "topic": "topic",
+            "description": "description",
+            "image": "../images/"
+        },
+        {
+            "name": "",
+            "topic": "",
+            "description": "",
+            "image": ""
+        },
+        {
+            "name": "",
+            "topic": "",
+            "description": "",
+            "image": ""
+        },
+        {
+            "name": "",
+            "topic": "",
+            "description": "",
+            "image": ""
+        }
+    ]
+}
