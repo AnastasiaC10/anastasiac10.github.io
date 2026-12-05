@@ -3,7 +3,7 @@
 /*variables*/
 :root {
     --primary-bg: 236, 244, 236;
-    --seconday-bg:78, 135, 78;
+    --secondary-bg:78, 135, 78;
     --hover-bg: 0, 128, 0; /*default green*/
     --radius: 5%;
 }
@@ -13,7 +13,7 @@
 body {
     font-family: 'Courier New', Courier, monospace;
 
-    background-color: var(--primary-bg);
+    background-color: rgb(var(--primary-bg));
     
     display: flex;
     flex-direction: column;
@@ -39,7 +39,6 @@ li a:hover {
 h1, h2, h3, h4, h5, h6 { /*make sure it's capitalized even if I forget*/
     text-transform: capitalize;
 }
-
 h5 {
     font-style: italic;
 }
@@ -56,7 +55,7 @@ h5 {
 
 /* navbar */
 .navbar {
-    background-color: rgb(var(--seconday-bg));
+    background-color: rgb(var(--secondary-bg));
     display: flex;
 
     position: sticky;
@@ -81,7 +80,7 @@ ul.navlinks li a {
 
 /* footer */
 #footer {
-    background-color: rgb(var(--seconday-bg));
+    background-color: rgb(var(--secondary-bg));
     position: relative;
     top: 10px;
 
@@ -154,7 +153,7 @@ ul.navlinks li a {
     padding: 5px;
 }
 #about-me #contact ul {
-    background-color: rgb(var(--seconday-bg));
+    background-color: rgb(var(--secondary-bg));
     padding: 15px;
     border-radius: var(--radius);
     height: 70%;
@@ -162,6 +161,36 @@ ul.navlinks li a {
 #about-me #contact li {
     display: flex;
 }
+
+/* learn more */
+#learn-more .content-divs {
+    display: flex;
+}
+
+#learn-more div {
+    width: 98%;
+}
+
+#learn-more .content-divs div {
+    background-color: rgb(var(--secondary-bg));
+    border: .15vw dashed black;
+
+    color: white;
+}
+
+#learn-more table {
+    position: relative;
+    left: 25%;
+}
+#learn-more td {
+    border-right: .15vw solid white;
+    padding-right: .6vw;
+    padding-left: .6vw;
+}
+#learn-more tr :nth-child(3) {
+    border: none; /*remove the line after the last value*/
+}
+
 
 /* learned from others */
 /* The Modal (background) */
@@ -174,7 +203,7 @@ ul.navlinks li a {
     width: 100%; /* Full width */
     height: 100%; /* Full height */
     overflow: auto; /* Enable scroll if needed */
-    background-color: rgba(var(--seconday-bg), 0.5); /* transparent green overlay on the window */
+    background-color: rgba(var(--secondary-bg), 0.5); /* transparent green overlay on the window */
 }
 
 /* Modal Content/Box */
@@ -228,7 +257,7 @@ ul.navlinks li a {
     padding: .3vw;
     margin: .3vw;
 
-    background-color: rgb(var(--seconday-bg));
+    background-color: rgb(var(--secondary-bg));
 }
 
 .talk-info #profile-pic {
@@ -245,7 +274,7 @@ ul.navlinks li a {
 }
 
 .talk-info button:hover {
-    background-color: rgb(var(--seconday-bg));
+    background-color: rgb(var(--secondary-bg));
     cursor: pointer;
     border: .05vw solid rgb(var(--hover-bg));
 }
@@ -257,5 +286,5 @@ ul.navlinks li a {
     color: white;
 
     border-radius: var(--radius);
-    border: .05vw solid rgb(var(--seconday-bg));
+    border: .05vw solid rgb(var(--secondary-bg));
 }
