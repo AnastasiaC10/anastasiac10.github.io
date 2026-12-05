@@ -3,10 +3,6 @@ loadData();
 async function loadData() {
     let talksData = {};
     let talksSection = document.getElementById("from-others").getElementsByClassName("grid")[0];
-
-    let beyondData = {};
-    let beyondSection = document.getElementById("beyond").getElementsByClassName("grid")[0];
-
     try {
         const response = await fetch("../jsons/talks.json");
         talksData = await response.json();
@@ -14,6 +10,8 @@ async function loadData() {
         talksData = {};
     }
 
+    let beyondData = {};
+    let beyondSection = document.getElementById("beyond").getElementsByClassName("grid")[0];
     try {
         const response = await fetch("../jsons/beyond.json");
         beyondData = await response.json();
@@ -21,14 +19,25 @@ async function loadData() {
         beyondData = {};
     }
 
+    let developedData = {};
+    let developedSection = document.getElementById("developed").getElementsByClassName("grid")[0];
+    try {
+        const response = await fetch("../jsons/developed.json");
+        developedData = await response.json();
+    } catch(error) {
+        developedData = {};
+    }
+
     fillOutGrid(talksData, talksSection);
     fillOutGrid(beyondData, beyondSection);
+    fillOutGrid(developedData, developedSection)
 }
 
 function fillOutGrid(data, section) {
     //important bits
     const contentList = Object.keys(data).includes("content") ? data.content : ["No content found"];
     const numCells = contentList.length;
+    console.log(numCells);
 
     const numRows = Math.ceil(numCells/2);
 
