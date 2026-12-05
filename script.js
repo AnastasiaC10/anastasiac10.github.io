@@ -11,16 +11,16 @@ function changeIcon() {
 }
 
 //learn from others section: pop out info
-function openModal(talkNum) {
+function openModal(modalID) {
     // Get the modal
-    var modal = document.getElementById("talk"+talkNum);
+    var modal = document.getElementById(modalID);
 
     modal.style.display = "block";
 }
 
-function closeModal(talkNum) {
+function closeModal(modalID) {
     // Get the modal
-    var modal = document.getElementById("talk"+talkNum);
+    var modal = document.getElementById(modalID);
 
     modal.style.display = "none";
 }
