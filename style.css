@@ -82,13 +82,13 @@ ul.navlinks li a {
 #footer {
     background-color: rgb(var(--secondary-bg));
     position: relative;
-    top: 10px;
+    top: .65vw;
 
     text-align: center;
 
     display: flex;
 
-    font-size: 10px;
+    font-size: .6vw;
     color: white;
 }
 
