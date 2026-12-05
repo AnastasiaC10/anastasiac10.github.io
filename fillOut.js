@@ -80,10 +80,14 @@ function fillOutGrid(data, section) {
                 </div>
             `;
 
+            if ((i+1) % 2 == 1 && i+1 == numCells) { //if this is the last cell & it's in its own row
+                smallInGrid.style.position = "relative";
+                smallInGrid.style.left = "25%";
+            }
             smallInGrid.appendChild(modal);
             currentRow.appendChild(smallInGrid);
 
-            if ((i+1) % 2 == 0) { //move to the next row for the next talk
+            if ((i+1) % 2 == 0) { //move to the next row for the next cell
                 currentRow = section.getElementsByClassName("row")[(i+1)/2];
             }
         }
