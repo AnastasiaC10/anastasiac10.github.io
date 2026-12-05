@@ -2,6 +2,7 @@ loadData();
 
 async function loadData() {
     let talksData = {};
+    let beyonData = {};
 
     try {
         const response = await fetch("../jsons/talks.json");
@@ -10,7 +11,15 @@ async function loadData() {
         talksData = {};
     }
 
+    try {
+        const response = await fetch("../jsons/beyond.json");
+        beyondData = await response.json();
+    } catch(error) {
+        beyondData = {};
+    }
+
     fillOutTalks(talksData);
+    fillOutBeyond(beyondData);
 }
 
 function fillOutTalks(talksData) {
@@ -39,9 +48,7 @@ function fillOutTalks(talksData) {
             let description = Object.keys(talksList[i]).includes("description") ? (talksList[i].description.length > 0 ? talksList[i].description : "No description given") : "Couldn't load description";
             let image = Object.keys(talksList[i]).includes("image") ? talksList[i].image : "../images/";
 
-            let smallInGrid = document.createElement('div');
-            smallInGrid.className = "talk-info";
-            smallInGrid.innerHTML = `
+            let startOfDiv = `
                 <div class="content" id="profile-pic">
                     <img src="`+image+`">
                 </div>
@@ -49,9 +56,14 @@ function fillOutTalks(talksData) {
                 <div>
                     <h4>`+name+`</h4>
                     <h5>`+topic+`</h5>
-                    <p>`+description.slice(0, 25)+"..."+`</p>
+                    <p>
+            `;
+            
+            let smallInGrid = document.createElement('div');
+            smallInGrid.className = "talk-info";
+            smallInGrid.innerHTML = startOfDiv+description.slice(0, 25)+"..."+`</p>
                     
-                    <button onclick="openModal(`+i+`)">See More</button>
+                    <button onclick="openModal('`+"talk"+i+`')">See More</button>
                 </div>
             `;
 
@@ -59,18 +71,10 @@ function fillOutTalks(talksData) {
             modal.id = "talk"+i;
             modal.className = "modal";
             modal.innerHTML = `
-                <div class="talk-info-expanded">
-                    <div class="content" id="profile-pic">
-                        <img src="`+image+`">
-                    </div>
-                    
-                    <div class="talk-desc">
-                        <h4>`+name+`</h4>
-                        <h5>`+topic+`</h5>
-                        <p>`+description+`</p>
+                <div class="talk-info-expanded">`+startOfDiv+description+`</p>
                     </div>
 
-                    <span class="close" onclick="closeModal(`+i+`)">&times;</span>
+                    <span class="close" onclick="closeModal('`+"talk"+i+`')">&times;</span>
                 </div>
             `;
 
@@ -83,3 +87,5 @@ function fillOutTalks(talksData) {
         }
     }
 }
+
+function fillOutBeyond(beyondData) {}
