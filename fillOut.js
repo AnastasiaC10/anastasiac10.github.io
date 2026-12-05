@@ -49,7 +49,7 @@ function fillOutTalks(talksData) {
                 <div>
                     <h4>`+name+`</h4>
                     <h5>`+topic+`</h5>
-                    <p>`+description.slice(0, 20)+"..."+`</p>
+                    <p>`+description.slice(0, 25)+"..."+`</p>
                     
                     <button onclick="openModal(`+i+`)">See More</button>
                 </div>

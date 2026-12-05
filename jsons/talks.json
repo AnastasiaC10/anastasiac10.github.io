@@ -1,28 +1,24 @@
 {
     "talks": [
         {
+            "name": "Name",
+            "topic": "topic",
+            "description": "description",
+            "image": "../images/"
+        },
+        {
+            "name": "Name",
+            "topic": "Topic",
+            "description": "testing the string slicing for the small box display. Is 20 characters too many, too few, or just right?",
+            "image": "../images/"
+        },
+        {
             "name": "name",
             "topic": "topic",
             "description": "description",
             "image": "../images/"
         },
         {
-            "name": "",
-            "topic": "",
-            "description": "",
-            "image": ""
-        },
-        {
-            "name": "",
-            "topic": "",
-            "description": "",
-            "image": ""
-        },
-        {
-            "name": "",
-            "topic": "",
-            "description": "",
-            "image": ""
         }
     ]
 }
