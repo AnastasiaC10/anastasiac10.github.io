@@ -34,9 +34,9 @@ function fillOutTalks(talksData) {
         for (let i = 0; i<numTalks; i++) { //put each talk in
             let talk = talksList[i];
 
-            let name = Object.keys(talksList[i]).includes("name") ? talksList[i].name : "Couldn't load name";
-            let topic = Object.keys(talksList[i]).includes("topic") ? talksList[i].topic : "Couldn't load topic";
-            let description = Object.keys(talksList[i]).includes("description") ? talksList[i].description : "Couldn't load description";
+            let name = Object.keys(talksList[i]).includes("name") ? (talksList[i].name.length > 0 ? talksList[i].name : "No name given") : "Couldn't load name";
+            let topic = Object.keys(talksList[i]).includes("topic") ? (talksList[i].topic.length > 0 ? talksList[i].topic : "No topic given") : "Couldn't load topic";
+            let description = Object.keys(talksList[i]).includes("description") ? (talksList[i].description.length > 0 ? talksList[i].description : "No description given") : "Couldn't load description";
             let image = Object.keys(talksList[i]).includes("image") ? talksList[i].image : "../images/";
 
             let smallInGrid = document.createElement('div');
