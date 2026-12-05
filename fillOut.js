@@ -28,11 +28,11 @@ async function loadData() {
 function fillOutGrid(data, section) {
     //important bits
     const contentList = Object.keys(data).includes("content") ? data.content : ["No content found"];
-    const numTalks = contentList.length;
+    const numCells = contentList.length;
 
-    const numRows = Math.ceil(numTalks/2);
+    const numRows = Math.ceil(numCells/2);
 
-    if (numTalks == 1 && contentList[0] === "No talks found") { //if there aren't any talks
+    if (numCells == 1 && contentList[0] === "No talks found") { //if there isn't any content
         console.log("error: no talks found");
         section.innerHTML = "<p><b>Error</b>: " + contentList[0] + "</p>";
     } else {
@@ -42,7 +42,7 @@ function fillOutGrid(data, section) {
 
         let currentRow = section.getElementsByClassName("row")[0];
         
-        for (let i = 0; i<numTalks; i++) { //put each talk in
+        for (let i = 0; i<numCells; i++) { //put each cell in (2 per row)
             let talk = contentList[i];
 
             let name = Object.keys(contentList[i]).includes("name") ? (contentList[i].name.length > 0 ? contentList[i].name : "No name given") : "Couldn't load name";
