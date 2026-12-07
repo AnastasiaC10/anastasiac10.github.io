@@ -28,12 +28,12 @@ async function loadData() {
         developedData = {};
     }
 
-    fillOutGrid(talksData, talksSection);
-    fillOutGrid(beyondData, beyondSection);
-    fillOutGrid(developedData, developedSection)
+    fillOutGrid(talksData, talksSection, "talk");
+    fillOutGrid(beyondData, beyondSection, "beyond");
+    fillOutGrid(developedData, developedSection, "developed");
 }
 
-function fillOutGrid(data, section) {
+function fillOutGrid(data, section, type) {
     //important bits
     const contentList = Object.keys(data).includes("content") ? data.content : ["No content found"];
     const numCells = contentList.length;
@@ -54,10 +54,16 @@ function fillOutGrid(data, section) {
         for (let i = 0; i<numCells; i++) { //put each cell in (2 per row)
             let talk = contentList[i];
 
-            let name = Object.keys(contentList[i]).includes("name") ? (contentList[i].name.length > 0 ? contentList[i].name : "No name given") : "Couldn't load name";
-            let topic = Object.keys(contentList[i]).includes("topic") ? (contentList[i].topic.length > 0 ? contentList[i].topic : "No topic given") : "Couldn't load topic";
-            let description = Object.keys(contentList[i]).includes("description") ? (contentList[i].description.length > 0 ? contentList[i].description : "No description given") : "Couldn't load description";
-            let image = Object.keys(contentList[i]).includes("image") ? contentList[i].image : "../images/";
+            let name = Object.keys(contentList[i]).includes("name") && contentList[i].name.length > 0 ? contentList[i].name : "Couldn't load name";
+            let topic = Object.keys(contentList[i]).includes("topic") && contentList[i].topic.length > 0 ? contentList[i].topic : "Couldn't load topic";
+            let description = Object.keys(contentList[i]).includes("description") && contentList[i].description.length > 0 ? contentList[i].description : "Couldn't load description";
+            let image = Object.keys(contentList[i]).includes("image") && contentList[i].image.length > 0 ? contentList[i].image : "../assets/images/placeholder.jpg";
+            let linkInc = Object.keys(contentList[i]).includes("link") && contentList[i].link.length > 0;
+            let link;
+
+            if (linkInc) {
+                link = contentList[i].link;
+            }
 
             let startOfDiv = `
                 <div class="content" id="profile-pic">
@@ -65,27 +71,27 @@ function fillOutGrid(data, section) {
                 </div>
                 
                 <div>
-                    <h4>`+name+`</h4>
+                    <h4>`+(linkInc ? `<a href="`+link+`"> > `+name+`</a>` : name)+`</h4>
                     <h5>`+topic+`</h5>
                     <p>
             `;
             
             let smallInGrid = document.createElement('div');
-            smallInGrid.className = "talk-info";
+            smallInGrid.className = "base-info";
             smallInGrid.innerHTML = startOfDiv+description.slice(0, 25)+"..."+`</p>
                     
-                    <button onclick="openModal('`+"talk"+i+`')">See More</button>
+                    <button onclick="openModal('`+type+i+`')">See More</button>
                 </div>
             `;
 
             let modal = document.createElement('div');
-            modal.id = "talk"+i;
+            modal.id = type+i;
             modal.className = "modal";
             modal.innerHTML = `
-                <div class="talk-info-expanded">`+startOfDiv+description+`</p>
+                <div class="info-expanded">`+startOfDiv+description+`</p>
                     </div>
 
-                    <span class="close" onclick="closeModal('`+"talk"+i+`')">&times;</span>
+                    <span class="close" onclick="closeModal('`+type+i+`')">&times;</span>
                 </div>
             `;
 

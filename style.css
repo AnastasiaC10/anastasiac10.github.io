@@ -28,11 +28,11 @@ ul {
     padding-inline-start: 0px;
 }
 
-li a {
+a{
     text-decoration: none;
     color: white;
 }
-li a:hover {
+a:hover {
     background-color: rgb(var(--hover-bg));
 }
 
@@ -192,22 +192,27 @@ ul.navlinks li a {
 }
 
 
-/* learned from others */
+/* learned from others, how I developed, beyond the classroom */
 /* The Modal (background) */
 .modal {
     display: none; /* Hidden by default */
+
     position: fixed; /* Stay in place */
     z-index: 1; /* Sit on top */
     left: 0;
     top: 0;
+
     width: 100%; /* Full width */
     height: 100%; /* Full height */
     overflow: auto; /* Enable scroll if needed */
+
     background-color: rgba(var(--secondary-bg), 0.5); /* transparent green overlay on the window */
+    
+    color: black;
 }
 
 /* Modal Content/Box */
-.talk-info-expanded {
+.info-expanded {
     background-color: rgb(var(--primary-bg));
     margin: 15% auto; /* centered */
     padding: 1.2vw; /*~20px*/
@@ -218,11 +223,18 @@ ul.navlinks li a {
     display: flex;
 }
 
-.talk-info-expanded div {
+.info-expanded div {
     margin: 1vw;
 }
 
-.talk-info-expanded .talk-desc {
+.info-expanded a {
+    color: black;
+}
+.info-expanded a:hover {
+    color: white;
+}
+
+.info-expanded .talk-desc {
     width: 80%;
 }
 
@@ -248,7 +260,7 @@ ul.navlinks li a {
     clear: after;
 }
 
-.talk-info {
+.base-info {
     display: flex;
 
     width: 50%;
@@ -258,28 +270,29 @@ ul.navlinks li a {
     margin: .3vw;
 
     background-color: rgb(var(--secondary-bg));
+    color: white;
 }
 
-.talk-info #profile-pic {
+.base-info #profile-pic {
     float: left;
 }
 
-.talk-info .content {
+.base-info .content {
     padding: .5vw; /*~15px at full screen*/
     margin: .6vw; /*~10px at full screen*/
 }
 
-.talk-info div:nth-child(2) {
+.base-info div:nth-child(2) {
     width: 80%;
 }
 
-.talk-info button:hover {
+.base-info button:hover {
     background-color: rgb(var(--secondary-bg));
     cursor: pointer;
     border: .05vw solid rgb(var(--hover-bg));
 }
 
-.talk-info button {
+.base-info button {
     background-color: rgb(var(--hover-bg));
 
     font-family: 'Courier New', Courier, monospace;
