@@ -226,6 +226,7 @@ ul.navlinks li a {
 }
 #where-next li:hover {
     cursor: pointer;
+    background-color: rgb(var(--hover-bg));
 }
 #where-next .info-expanded {
     width: 80%; /*to make sure width is 80% instead of being overridden by more specific rule*/

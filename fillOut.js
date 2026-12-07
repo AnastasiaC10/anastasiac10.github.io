@@ -196,7 +196,7 @@ function fillOutGoals(goalData) {
                     <p>`+why+`</p>
                     <p>`+how+`</p>
                 </div>
-                <span class="close">&times</span>
+                <span class="close" onclick="closeModal('goal`+(i+1)+`')">&times</span>
             </div>
         `;
 
