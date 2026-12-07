@@ -58,6 +58,12 @@ function fillOutGrid(data, section) {
             let topic = Object.keys(contentList[i]).includes("topic") ? (contentList[i].topic.length > 0 ? contentList[i].topic : "No topic given") : "Couldn't load topic";
             let description = Object.keys(contentList[i]).includes("description") ? (contentList[i].description.length > 0 ? contentList[i].description : "No description given") : "Couldn't load description";
             let image = Object.keys(contentList[i]).includes("image") ? contentList[i].image : "../images/";
+            let linkInc = Object.keys(contentList[i]).includes("link");
+            let link;
+
+            if (linkInc) {
+                link = contentList[i].link;
+            }
 
             let startOfDiv = `
                 <div class="content" id="profile-pic">
@@ -65,7 +71,7 @@ function fillOutGrid(data, section) {
                 </div>
                 
                 <div>
-                    <h4>`+name+`</h4>
+                    <h4>`+(linkInc ? `<a href="`+link+`">`+name+`</a>` : name)+`</h4>
                     <h5>`+topic+`</h5>
                     <p>
             `;
