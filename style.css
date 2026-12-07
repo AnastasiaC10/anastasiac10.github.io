@@ -162,22 +162,25 @@ ul.navlinks li a {
     display: flex;
 }
 
-/* learn more */
-#learn-more .content-divs {
+/* learn more, prof & industry */
+#learn-more .content-divs, #prof-industry .content-divs {
     display: flex;
 }
 
-#learn-more div {
-    width: 98%;
+#learn-more div, #prof-industry div {
+    width: 100%;
 }
 
-#learn-more .content-divs div {
+#learn-more .content-divs div, #prof-industry .content-divs div, #prof-industry #during {
     background-color: rgb(var(--secondary-bg));
     border: .15vw dashed black;
 
     color: white;
+
+    margin: 2vw;
 }
 
+/*the values section in learn more*/
 #learn-more table {
     position: relative;
     left: 25%;
@@ -191,6 +194,31 @@ ul.navlinks li a {
     border: none; /*remove the line after the last value*/
 }
 
+/*during in prof-industry*/
+#prof-industry #during {
+    width: 95%;
+}
+.imageCol#left {
+    float: left;
+}
+.imageCol#right {
+    float: right;
+}
+.imageCol ul {
+    list-style-type: none;
+}
+.imageCol {
+    width: 15%;
+
+    background-color: rgb(var(--hover-bg));
+    
+    border-radius: var(--radius);
+
+    padding: 1vw;
+}
+.imageCol img {
+    width: 100%;
+}
 
 /* learned from others, how I developed, beyond the classroom */
 /* The Modal (background) */
@@ -301,3 +329,12 @@ ul.navlinks li a {
     border-radius: var(--radius);
     border: .05vw solid rgb(var(--secondary-bg));
 }
+
+/* professional & industry */
+/* #prof-industry div {
+    background-color: rgb(var(--secondary-bg));
+    color: white;
+    border-radius: var(--radius);
+
+    padding: 1vw;
+} */
