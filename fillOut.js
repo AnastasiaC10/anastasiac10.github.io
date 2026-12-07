@@ -57,7 +57,7 @@ function fillOutGrid(data, section, type) {
             let name = Object.keys(contentList[i]).includes("name") && contentList[i].name.length > 0 ? contentList[i].name : "Couldn't load name";
             let topic = Object.keys(contentList[i]).includes("topic") && contentList[i].topic.length > 0 ? contentList[i].topic : "Couldn't load topic";
             let description = Object.keys(contentList[i]).includes("description") && contentList[i].description.length > 0 ? contentList[i].description : "Couldn't load description";
-            let image = Object.keys(contentList[i]).includes("image") && contentList[i].image.length > 0 ? contentList[i].image : "../assets/images/placeholder.jpg";
+            let image = Object.keys(contentList[i]).includes("image") && contentList[i].image.length > 0 ? contentList[i].image : "../assets/images/placeholder.png";
             let linkInc = Object.keys(contentList[i]).includes("link") && contentList[i].link.length > 0;
             let link;
 
