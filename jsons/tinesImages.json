@@ -1,6 +1,10 @@
 {
     "images": [
-        "./assets/images/placeholder.png",
-        "./assets/images/placeholder.png"
+        "./assets/images/Tines/intro.jpeg",
+        "./assets/images/Tines/whiteboard.jpeg",
+        "./assets/images/Tines/presentation.jpeg",
+        "./assets/images/Tines/call.jpeg",
+        "./assets/images/Tines/working-around-laptop.jpeg",
+        "./assets/images/Tines/group-photo.jpeg"
     ]
 }

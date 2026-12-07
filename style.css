@@ -197,6 +197,9 @@ ul.navlinks li a {
 /*during in prof-industry*/
 #prof-industry #during {
     width: 95%;
+    max-height: 90vh;
+
+    overflow: auto;
 }
 .imageCol#left {
     float: left;
@@ -204,17 +207,20 @@ ul.navlinks li a {
 .imageCol#right {
     float: right;
 }
-.imageCol ul {
-    list-style-type: none;
-}
 .imageCol {
+    list-style-type: none;
+
     width: 15%;
+    min-height: 90vh;
 
     background-color: rgb(var(--hover-bg));
     
     border-radius: var(--radius);
 
     padding: 1vw;
+}
+.imageCol li {
+    margin-top: .5vw;
 }
 .imageCol img {
     width: 100%;
@@ -329,12 +335,3 @@ ul.navlinks li a {
     border-radius: var(--radius);
     border: .05vw solid rgb(var(--secondary-bg));
 }
-
-/* professional & industry */
-/* #prof-industry div {
-    background-color: rgb(var(--secondary-bg));
-    color: white;
-    border-radius: var(--radius);
-
-    padding: 1vw;
-} */
