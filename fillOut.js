@@ -99,7 +99,7 @@ function fillOutGrid(data, section, type) {
             
             let smallInGrid = document.createElement('div');
             smallInGrid.className = "base-info";
-            smallInGrid.innerHTML = startOfDiv+description.slice(0, 25)+"..."+`</p>
+            smallInGrid.innerHTML = startOfDiv+description.slice(0, 55)+"..."+`</p>
                     
                     <button onclick="openModal('`+type+i+`')">See More</button>
                 </div>
