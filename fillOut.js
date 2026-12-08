@@ -117,8 +117,7 @@ function fillOutGrid(data, section, type) {
             `;
 
             if ((i+1) % 2 == 1 && i+1 == numCells) { //if this is the last cell & it's in its own row
-                smallInGrid.style.position = "relative";
-                smallInGrid.style.left = "25%";
+                smallInGrid.id = "last-cell";
             }
             smallInGrid.appendChild(modal);
             currentRow.appendChild(smallInGrid);
