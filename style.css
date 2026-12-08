@@ -5,15 +5,23 @@
     --primary-bg: 236, 244, 236;
     --secondary-bg:78, 135, 78;
     --hover-bg: 0, 128, 0; /*default green*/
+
+    --prim-text: black;
+    --sec-text: white;
+
     --radius: 5%;
 }
 
 
 /*overall rules*/
+* {
+    max-width: 100%;
+}
 body {
     font-family: 'Courier New', Courier, monospace;
 
     background-color: rgb(var(--primary-bg));
+    color: var(--prim-text);
     
     display: flex;
     flex-direction: column;
@@ -25,12 +33,16 @@ body {
 
 ul {
     list-style-type: none;
-    padding-inline-start: 0px;
+    padding-inline-start: 0;
+}
+ol {
+    list-style-position: inside;
+    padding-inline-start: 0;
 }
 
-a{
+a {
     text-decoration: none;
-    color: white;
+    color: var(--sec-text);
 }
 a:hover {
     background-color: rgb(var(--hover-bg));
@@ -44,24 +56,44 @@ h5 {
 }
 
 .icon {
-    width: 25px;
-    height: 25px;
-    padding: 5px;
+    width: 1.5vw;
+    height: 1.5vw;
+    padding: .3vw;
 }
 .icon a {
     text-decoration: none;
-    color: white;
+    color: var(--sec-text);
 }
 
 /* navbar */
 .navbar {
     background-color: rgb(var(--secondary-bg));
+
     display: flex;
+    justify-content: space-evenly;
+    align-items: center;
 
     position: sticky;
     top: 0;
 
-    color: white;
+    color: var(--sec-text);
+    border-bottom: .05vw solid rgb(var(--primary-bg));
+
+    z-index: 1;
+
+    min-height: 8vh;
+
+    @media screen and (max-width: 900px) {
+        font-size: 1.5vw;
+    }
+}
+
+#navIcon {
+    position: absolute;
+    left: 2vw;
+    top: .5vh;
+
+    padding: .6vw;
 }
 
 ul.navlinks {
@@ -75,7 +107,11 @@ ul.navlinks {
 ul.navlinks li a {
     float: left;
     display: block;
-    padding: 10px;
+    padding: .6vw;
+}
+
+#themesIcon {
+    padding: .6vw;
 }
 
 /* footer */
@@ -88,8 +124,8 @@ ul.navlinks li a {
 
     display: flex;
 
-    font-size: .6vw;
-    color: white;
+    font-size: 10px;
+    color: var(--sec-text);
 }
 
 #footer ul {
@@ -108,7 +144,7 @@ ul.navlinks li a {
 .sections {
     margin: 0.4vw; /*~8px, which is default for body*/
     
-    margin-bottom: 10px;
+    margin-bottom: .66vw;
     clear: both;
     flex-grow: 1;
 }
@@ -122,16 +158,18 @@ ul.navlinks li a {
 
 #profile-pic {
     background-color: rgb(var(--hover-bg));
+    color: var(--sec-text);
+
     width: 15%;
+
+    /*space evenly*/
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
 }
 #profile-pic img {
     width: 100%;
-}
-
-.icon {
-    width: 1.5vw;
-    height: 1.5vw;
-    padding: .3vw;
+    height: auto;
 }
 
 
@@ -142,6 +180,7 @@ ul.navlinks li a {
 
 #about-me ul {
     list-style-type: circle;
+    list-style-position: inside;
 }
 #about-me #desc {
     width: 65%;
@@ -150,32 +189,49 @@ ul.navlinks li a {
 #about-me #contact {
     background-color: rgb(var(--hover-bg));
     width: 15%;
-    padding: 5px;
+    padding: .33vw; /*~5px*/
+
+    @media screen and (max-width: 800px) {
+    font-size: 1.8vw;
+    }
 }
 #about-me #contact ul {
     background-color: rgb(var(--secondary-bg));
     padding: 15px;
     border-radius: var(--radius);
     height: 70%;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+
 }
 #about-me #contact li {
     display: flex;
 }
 
-/* learn more, prof & industry */
-#learn-more .content-divs, #prof-industry .content-divs {
+/* learn more, prof & industry, where-next */
+#learn-more .content-divs, #prof-industry .content-divs, #where-next .content-divs {
     display: flex;
+
+    @media screen and (max-width: 800px) {
+        display: initial;
+    }
 }
 
-#learn-more div, #prof-industry div {
+#learn-more div, #prof-industry div, #where-next div {
     width: 100%;
+
+    @media screen and (max-width: 800px) {
+        width: 95%;
+    }
 }
 
-#learn-more .content-divs div, #prof-industry .content-divs div, #prof-industry #during {
+#learn-more .content-divs div, #prof-industry .content-divs div, #prof-industry #during, #where-next .content-divs div {
     background-color: rgb(var(--secondary-bg));
-    border: .15vw dashed black;
+    border: .15vw dashed var(--prim-text);
 
-    color: white;
+    color: var(--sec-text);
 
     margin: 2vw;
 }
@@ -186,7 +242,7 @@ ul.navlinks li a {
     left: 25%;
 }
 #learn-more td {
-    border-right: .15vw solid white;
+    border-right: .15vw solid var(--sec-text);
     padding-right: .6vw;
     padding-left: .6vw;
 }
@@ -209,6 +265,10 @@ ul.navlinks li a {
 }
 .imageCol {
     list-style-type: none;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
 
     width: 15%;
     min-height: 90vh;
@@ -224,6 +284,18 @@ ul.navlinks li a {
 }
 .imageCol img {
     width: 100%;
+}
+
+/*modals for where-next*/
+#where-next .modals {
+    width: 0%;
+}
+#where-next #goals li:hover {
+    cursor: pointer;
+    background-color: rgb(var(--hover-bg));
+}
+#where-next .info-expanded {
+    width: 80%; /*to make sure width is 80% instead of being overridden by more specific rule*/
 }
 
 /* learned from others, how I developed, beyond the classroom */
@@ -242,16 +314,19 @@ ul.navlinks li a {
 
     background-color: rgba(var(--secondary-bg), 0.5); /* transparent green overlay on the window */
     
-    color: black;
+    color: var(--prim-text);
 }
 
 /* Modal Content/Box */
 .info-expanded {
     background-color: rgb(var(--primary-bg));
+
     margin: 15% auto; /* centered */
     padding: 1.2vw; /*~20px*/
+
     border: .06vw solid rgb(var(--hover-bg));
     border-radius: var(--radius);
+
     width: 80%;
 
     display: flex;
@@ -262,10 +337,10 @@ ul.navlinks li a {
 }
 
 .info-expanded a {
-    color: black;
+    color: var(--prim-text);
 }
 .info-expanded a:hover {
-    color: white;
+    color: var(--sec-text);
 }
 
 .info-expanded .talk-desc {
@@ -292,6 +367,10 @@ ul.navlinks li a {
     display: flex;
     margin-left: 0%;
     clear: after;
+
+    @media screen and (max-width: 800px) {
+        display: initial;
+    }
 }
 
 .base-info {
@@ -304,7 +383,21 @@ ul.navlinks li a {
     margin: .3vw;
 
     background-color: rgb(var(--secondary-bg));
-    color: white;
+    color: var(--sec-text);
+
+    @media screen and (max-width: 800px) {
+        margin-left: 5vw;
+        width: 90%;
+    }
+}
+
+.base-info#last-cell {
+    position: relative;
+    left: 25%;
+
+    @media screen and (max-width: 800px) {
+        left: 0%;
+    }
 }
 
 .base-info #profile-pic {
@@ -318,6 +411,7 @@ ul.navlinks li a {
 
 .base-info div:nth-child(2) {
     width: 80%;
+    margin: 1vw;
 }
 
 .base-info button:hover {
@@ -330,7 +424,7 @@ ul.navlinks li a {
     background-color: rgb(var(--hover-bg));
 
     font-family: 'Courier New', Courier, monospace;
-    color: white;
+    color: var(--sec-text);
 
     border-radius: var(--radius);
     border: .05vw solid rgb(var(--secondary-bg));

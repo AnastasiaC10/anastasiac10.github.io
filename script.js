@@ -2,12 +2,10 @@
 
 function changeIcon() {
     icon = document.getElementById("navIcon");
+    let pos1 = ":)";
+    let pos2 = ":D";
     
-    if (icon.innerText == ":)") {
-        icon.innerText = ":D";
-    } else {
-        icon.innerText = ":)";
-    }
+    icon.innerText = icon.innerText == pos1 ? pos2 : pos1;
 }
 
 //learn from others section: pop out info

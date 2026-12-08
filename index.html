@@ -1,29 +1,35 @@
 <!DOCTYPE html>
 <head>
     <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 
 <body>
     <div class="navbar">
         <!--pretty navbar - icon in the left corner-->
-        <div class="icon">
-            <a id="navIcon" href="index.html" onmouseOver="changeIcon()" onmouseleave="changeIcon()">:)</a>
+        <div>
+            <a id="navIcon" href="index.html" onmouseover="changeIcon()" onmouseleave="changeIcon()">:)</a>
         </div>
         <ul class="navlinks">
             <li><a href="#about-me">About Me</a></li> <!--20%-->
             <li><a href="#learn-more">Learn More</a></li> <!--10%-->
-            <li><a href="#from-others">What I Learned From Others</a></li> <!--20%-->
-            <li><a href="#prof-industry">Professional & Industry</a></li> <!--10%-->
-            <li><a href="#beyond">Beyond the Classroom</a></li> <!--15%-->
-            <li><a href="#devoloped">How I Developed This Year</a></li> <!--15%-->
-            <li><a href="#where-next">Where Am I Going Next?</a></li> <!--10%-->
+            <li><a href="#from-others">Talks</a></li> <!--20%-->
+            <li><a href="#prof-industry">Tines Hackathon</a></li> <!--10%-->
+            <li><a href="#beyond">Extracurriculars</a></li> <!--15%-->
+            <li><a href="#devoloped">This Year</a></li> <!--15%-->
+            <li><a href="#where-next">The Future</a></li> <!--10%-->
         </ul>
+        <div class="icon">
+            <a id="themesIcon" onclick="" href="">Themes</a>
+        </div>
     </div>
     
     <div class="sections">
         <div id="about-me"> <!--20%-->
             <div class="content" id="profile-pic">
+                <div>~</div>
                 <img src="./assets/images/profile-pic.jpg">
+                <div>~</div>
             </div>
             <div id="desc" class="content">
                 <h3>Anastasia Currie</h3>
@@ -217,6 +223,32 @@
 
         <div id="where-next"> <!--10%, 200-300 words-->
             <h3>Where Am I Going Next?</h3>
+            <div class="content-divs">
+                <div class="content" id="resources">
+                    <h4>Resources</h4>
+                    <ol>
+                        <li>Resource 1: because xyz</li>
+                        <li>Resource 2 (unread): because abc</li>
+                    </ol>
+                </div>
+                <div class="content" id="goals">
+                    <h4>My Goals</h4>
+                    <h5>Click a goal to learn more</h5>
+                    <ol>
+                    </ol>
+                </div>
+            </div>
+            <div class="modals">
+                    <!-- <div class="modal" id="goal1">
+                        
+                            <div class="info-expanded">
+                                <div>
+                                    <p>hello!</p>
+                                </div>
+                                <span class="close" onclick="closeModal('goal1')">&times;</span>
+                            </div>
+                    </div> -->
+                </div>
             <!--
                 Include a list of 5-10 resources that will support your future career development.
                 These may include:
