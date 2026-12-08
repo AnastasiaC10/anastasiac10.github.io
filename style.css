@@ -15,7 +15,7 @@
 }
 body {
     font-family: 'Courier New', Courier, monospace;
-    font-size: 1.05vw;
+    /* font-size: 1.05vw; */
 
     background-color: rgb(var(--primary-bg));
     
@@ -96,7 +96,7 @@ ul.navlinks li a {
 
     display: flex;
 
-    font-size: .6vw;
+    font-size: 10px;
     color: white;
 }
 
@@ -126,6 +126,8 @@ ul.navlinks li a {
     padding: 1vw; /*~15px at full screen*/
     margin: .3vw; /*~5px at full screen*/
     text-align: center;
+    
+    height: 100%;
 }
 
 #profile-pic {
@@ -160,6 +162,8 @@ ul.navlinks li a {
     background-color: rgb(var(--hover-bg));
     width: 15%;
     padding: 5px;
+
+    font-size: 1.05vw;
 }
 #about-me #contact ul {
     background-color: rgb(var(--secondary-bg));
@@ -339,7 +343,7 @@ ul.navlinks li a {
     }
 }
 
-.base-info #last-cell {
+.base-info#last-cell {
     position: relative;
     left: 25%;
 
