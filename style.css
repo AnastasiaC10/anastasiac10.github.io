@@ -271,7 +271,7 @@ ul.navlinks li a {
     justify-content: space-evenly;
 
     width: 15%;
-    min-height: 100vh;
+    min-height: 77vh; /*cut off before scrolling begins*/
 
     background-color: rgb(var(--hover-bg));
     
