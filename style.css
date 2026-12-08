@@ -22,6 +22,7 @@ body {
     /* font-size: 1.05vw; */
 
     background-color: rgb(var(--primary-bg));
+    color: var(--prim-text);
     
     display: flex;
     flex-direction: column;
