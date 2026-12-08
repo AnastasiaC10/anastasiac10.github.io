@@ -5,6 +5,10 @@
     --primary-bg: 236, 244, 236;
     --secondary-bg:78, 135, 78;
     --hover-bg: 0, 128, 0; /*default green*/
+
+    --prim-text: black;
+    --sec-text: white;
+
     --radius: 5%;
 }
 
@@ -38,7 +42,7 @@ ol {
 
 a {
     text-decoration: none;
-    color: white;
+    color: var(--sec-text);
 }
 a:hover {
     background-color: rgb(var(--hover-bg));
@@ -58,7 +62,7 @@ h5 {
 }
 .icon a {
     text-decoration: none;
-    color: white;
+    color: var(--sec-text);
 }
 
 /* navbar */
@@ -69,7 +73,7 @@ h5 {
     position: sticky;
     top: 0;
 
-    color: white;
+    color: var(--sec-text);
 }
 
 ul.navlinks {
@@ -97,7 +101,7 @@ ul.navlinks li a {
     display: flex;
 
     font-size: 10px;
-    color: white;
+    color: var(--sec-text);
 }
 
 #footer ul {
@@ -134,6 +138,7 @@ ul.navlinks li a {
 }
 #profile-pic img {
     width: 100%;
+    height: auto;
 }
 
 .icon {
@@ -194,9 +199,9 @@ ul.navlinks li a {
 
 #learn-more .content-divs div, #prof-industry .content-divs div, #prof-industry #during, #where-next .content-divs div {
     background-color: rgb(var(--secondary-bg));
-    border: .15vw dashed black;
+    border: .15vw dashed var(--prim-text);
 
-    color: white;
+    color: var(--sec-text);
 
     margin: 2vw;
 }
@@ -207,7 +212,7 @@ ul.navlinks li a {
     left: 25%;
 }
 #learn-more td {
-    border-right: .15vw solid white;
+    border-right: .15vw solid var(--sec-text);
     padding-right: .6vw;
     padding-left: .6vw;
 }
@@ -269,7 +274,7 @@ ul.navlinks li a {
 
     background-color: rgba(var(--secondary-bg), 0.5); /* transparent green overlay on the window */
     
-    color: black;
+    color: var(--prim-text);
 }
 
 /* Modal Content/Box */
@@ -292,10 +297,10 @@ ul.navlinks li a {
 }
 
 .info-expanded a {
-    color: black;
+    color: var(--prim-text);
 }
 .info-expanded a:hover {
-    color: white;
+    color: var(--sec-text);
 }
 
 .info-expanded .talk-desc {
@@ -338,7 +343,7 @@ ul.navlinks li a {
     margin: .3vw;
 
     background-color: rgb(var(--secondary-bg));
-    color: white;
+    color: var(--sec-text);
 
     @media screen and (max-width: 800px) {
         margin-left: 5vw;
@@ -379,7 +384,7 @@ ul.navlinks li a {
     background-color: rgb(var(--hover-bg));
 
     font-family: 'Courier New', Courier, monospace;
-    color: white;
+    color: var(--sec-text);
 
     border-radius: var(--radius);
     border: .05vw solid rgb(var(--secondary-bg));
