@@ -37,11 +37,21 @@ async function loadData() {
         tinesImages = {};
     }
 
+    let goalsData = {};
+    try {
+        const response = await fetch("../jsons/goals.json");
+        goalsData = await response.json();
+    } catch(error) {
+        goalsData = {};
+    }
+
     fillOutGrid(talksData, talksSection, "talk");
     fillOutGrid(beyondData, beyondSection, "beyond");
     fillOutGrid(developedData, developedSection, "developed");
 
     fillOutImages(tinesImages, tinesSection);
+
+    fillOutGoals(goalsData)
 }
 
 function fillOutGrid(data, section, type) {
@@ -63,17 +73,17 @@ function fillOutGrid(data, section, type) {
         let currentRow = section.getElementsByClassName("row")[0];
         
         for (let i = 0; i<numCells; i++) { //put each cell in (2 per row)
-            let talk = contentList[i];
+            let current = contentList[i];
 
-            let name = Object.keys(contentList[i]).includes("name") && contentList[i].name.length > 0 ? contentList[i].name : "Couldn't load name";
-            let topic = Object.keys(contentList[i]).includes("topic") && contentList[i].topic.length > 0 ? contentList[i].topic : "Couldn't load topic";
-            let description = Object.keys(contentList[i]).includes("description") && contentList[i].description.length > 0 ? contentList[i].description : "Couldn't load description";
-            let image = Object.keys(contentList[i]).includes("image") && contentList[i].image.length > 0 ? contentList[i].image : "./assets/images/placeholder.png";
-            let linkInc = Object.keys(contentList[i]).includes("link") && contentList[i].link.length > 0;
+            let name = Object.keys(current).includes("name") && current.name.length > 0 ? current.name : "Couldn't load name";
+            let topic = Object.keys(current).includes("topic") && current.topic.length > 0 ? current.topic : "Couldn't load topic";
+            let description = Object.keys(current).includes("description") && current.description.length > 0 ? current.description : "Couldn't load description";
+            let image = Object.keys(current).includes("image") && current.image.length > 0 ? current.image : "./assets/images/placeholder.png";
+            let linkInc = Object.keys(current).includes("link") && current.link.length > 0;
             let link;
 
             if (linkInc) {
-                link = contentList[i].link;
+                link = current.link;
             }
 
             let startOfDiv = `
@@ -89,7 +99,7 @@ function fillOutGrid(data, section, type) {
             
             let smallInGrid = document.createElement('div');
             smallInGrid.className = "base-info";
-            smallInGrid.innerHTML = startOfDiv+description.slice(0, 25)+"..."+`</p>
+            smallInGrid.innerHTML = startOfDiv+description.slice(0, 55)+"..."+`</p>
                     
                     <button onclick="openModal('`+type+i+`')">See More</button>
                 </div>
@@ -152,5 +162,47 @@ function fillOutImages(imageData, cols) {
         if (i+1 == numByCol) {
             currentColNum++; 
         }
+    }
+}
+
+function fillOutGoals(goalData) {
+    let goals = Object.keys(goalData).includes("goals") ? goalData.goals : [];
+    let list = document.getElementById("where-next").getElementsByTagName("ol")[1];
+    let modals = document.getElementById("where-next").getElementsByClassName("modals")[0];
+
+    for (let i=0; i < goals.length; i++) {
+        let goal = Object.keys(goals[i]).includes("goal") && goals[i].goal.length > 0 ? goals[i].goal : "Couldn't load goal";
+        let deadline = Object.keys(goals[i]).includes("deadline") && goals[i].deadline.length > 0 ? goals[i].deadline : "Couldn't load deadline";
+        let why = Object.keys(goals[i]).includes("why")? goals[i].why : "";
+        let how = Object.keys(goals[i]).includes("how") ? goals[i].how : "";
+
+        if (why.length == 0 && how.length == 0) {
+            why = "Couldn't load description";
+        }
+
+        //add it to the list
+        let item = document.createElement("li");
+        item.setAttribute("onclick", "openModal('goal"+(i+1)+"')");
+        item.append(goal);
+        list.append(item);
+
+        //make a modal for it
+        let modalInner = `
+            <div class="info-expanded">
+                <div>
+                    <h4>`+goal+`</h4>
+                    <h5> Deadline: `+deadline+`</h5>
+                    <p>`+why+`</p>
+                    <p>`+how+`</p>
+                </div>
+                <span class="close" onclick="closeModal('goal`+(i+1)+`')">&times</span>
+            </div>
+        `;
+
+        let modal = document.createElement("div");
+        modal.className = "modal";
+        modal.id = "goal"+(i+1);
+        modal.innerHTML = modalInner;
+        modals.append(modal);
     }
 }

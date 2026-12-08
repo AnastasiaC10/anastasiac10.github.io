@@ -27,8 +27,12 @@ ul {
     list-style-type: none;
     padding-inline-start: 0px;
 }
+ol {
+    list-style-position: inside;
+    padding-inline-start: 0px;
+}
 
-a{
+a {
     text-decoration: none;
     color: white;
 }
@@ -162,16 +166,16 @@ ul.navlinks li a {
     display: flex;
 }
 
-/* learn more, prof & industry */
-#learn-more .content-divs, #prof-industry .content-divs {
+/* learn more, prof & industry, where-next */
+#learn-more .content-divs, #prof-industry .content-divs, #where-next .content-divs {
     display: flex;
 }
 
-#learn-more div, #prof-industry div {
+#learn-more div, #prof-industry div, #where-next div {
     width: 100%;
 }
 
-#learn-more .content-divs div, #prof-industry .content-divs div, #prof-industry #during {
+#learn-more .content-divs div, #prof-industry .content-divs div, #prof-industry #during, #where-next .content-divs div {
     background-color: rgb(var(--secondary-bg));
     border: .15vw dashed black;
 
@@ -218,6 +222,18 @@ ul.navlinks li a {
 }
 .imageCol img {
     width: 100%;
+}
+
+/*modals for where-next*/
+#where-next .modals {
+    width: 0%;
+}
+#where-next #goals li:hover {
+    cursor: pointer;
+    background-color: rgb(var(--hover-bg));
+}
+#where-next .info-expanded {
+    width: 80%; /*to make sure width is 80% instead of being overridden by more specific rule*/
 }
 
 /* learned from others, how I developed, beyond the classroom */
@@ -329,12 +345,3 @@ ul.navlinks li a {
     border-radius: var(--radius);
     border: .05vw solid rgb(var(--secondary-bg));
 }
-
-/* professional & industry */
-/* #prof-industry div {
-    background-color: rgb(var(--secondary-bg));
-    color: white;
-    border-radius: var(--radius);
-
-    padding: 1vw;
-} */
