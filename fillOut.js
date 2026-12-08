@@ -172,7 +172,7 @@ function fillOutGoals(goalData) {
 
     for (let i=0; i < goals.length; i++) {
         let goal = Object.keys(goals[i]).includes("goal") && goals[i].goal.length > 0 ? goals[i].goal : "Couldn't load goal";
-        let date = Object.keys(goals[i]).includes("date") && goals[i].goal.date > 0 ? goals[i].date : "Couldn't load date";
+        let deadline = Object.keys(goals[i]).includes("deadline") && goals[i].goal.deadline > 0 ? goals[i].deadline : "Couldn't load deadline";
         let why = Object.keys(goals[i]).includes("why")? goals[i].why : "";
         let how = Object.keys(goals[i]).includes("how") ? goals[i].how : "";
 
@@ -181,7 +181,6 @@ function fillOutGoals(goalData) {
         }
 
         //add it to the list
-        console.log("got here!");
         let item = document.createElement("li");
         item.setAttribute("onclick", "openModal('goal"+(i+1)+"')");
         item.append(goal);
@@ -192,7 +191,7 @@ function fillOutGoals(goalData) {
             <div class="info-expanded">
                 <div>
                     <h4>`+goal+`</h4>
-                    <h5>`+date+`</h5>
+                    <h5> Deadline: `+deadline+`</h5>
                     <p>`+why+`</p>
                     <p>`+how+`</p>
                 </div>
