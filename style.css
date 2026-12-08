@@ -10,8 +10,12 @@
 
 
 /*overall rules*/
+* {
+    max-width: 100%;
+}
 body {
     font-family: 'Courier New', Courier, monospace;
+    font-size: 1.05vw;
 
     background-color: rgb(var(--primary-bg));
     
@@ -170,10 +174,18 @@ ul.navlinks li a {
 /* learn more, prof & industry, where-next */
 #learn-more .content-divs, #prof-industry .content-divs, #where-next .content-divs {
     display: flex;
+
+    @media screen and (max-width: 800px) {
+        display: initial;
+    }
 }
 
 #learn-more div, #prof-industry div, #where-next div {
     width: 100%;
+
+    @media screen and (max-width: 800px) {
+        width: 95%;
+    }
 }
 
 #learn-more .content-divs div, #prof-industry .content-divs div, #prof-industry #during, #where-next .content-divs div {
@@ -303,6 +315,10 @@ ul.navlinks li a {
     display: flex;
     margin-left: 0%;
     clear: after;
+
+    @media screen and (max-width: 800px) {
+        display: initial;
+    }
 }
 
 .base-info {
@@ -316,6 +332,20 @@ ul.navlinks li a {
 
     background-color: rgb(var(--secondary-bg));
     color: white;
+
+    @media screen and (max-width: 800px) {
+        margin-left: 5vw;
+        width: 90%;
+    }
+}
+
+.base-info #last-cell {
+    position: relative;
+    left: 25%;
+
+    @media screen and (max-width: 800px) {
+        left: 0%;
+    }
 }
 
 .base-info #profile-pic {
