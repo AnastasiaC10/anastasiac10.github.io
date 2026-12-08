@@ -172,7 +172,7 @@ function fillOutGoals(goalData) {
 
     for (let i=0; i < goals.length; i++) {
         let goal = Object.keys(goals[i]).includes("goal") && goals[i].goal.length > 0 ? goals[i].goal : "Couldn't load goal";
-        let deadline = Object.keys(goals[i]).includes("deadline") && goals[i].goal.deadline > 0 ? goals[i].deadline : "Couldn't load deadline";
+        let deadline = Object.keys(goals[i]).includes("deadline") && goals[i].deadline.length > 0 ? goals[i].deadline : "Couldn't load deadline";
         let why = Object.keys(goals[i]).includes("why")? goals[i].why : "";
         let how = Object.keys(goals[i]).includes("how") ? goals[i].how : "";
 
