@@ -29,11 +29,11 @@ body {
 
 ul {
     list-style-type: none;
-    padding-inline-start: 0px;
+    padding-inline-start: 0;
 }
 ol {
     list-style-position: inside;
-    padding-inline-start: 0px;
+    padding-inline-start: 0;
 }
 
 a {
@@ -52,9 +52,9 @@ h5 {
 }
 
 .icon {
-    width: 25px;
-    height: 25px;
-    padding: 5px;
+    width: 1.5vw;
+    height: 1.5vw;
+    padding: 1.5vw;
 }
 .icon a {
     text-decoration: none;
@@ -83,7 +83,7 @@ ul.navlinks {
 ul.navlinks li a {
     float: left;
     display: block;
-    padding: 10px;
+    padding: .6vw;
 }
 
 /* footer */
@@ -116,7 +116,7 @@ ul.navlinks li a {
 .sections {
     margin: 0.4vw; /*~8px, which is default for body*/
     
-    margin-bottom: 10px;
+    margin-bottom: .66vw;
     clear: both;
     flex-grow: 1;
 }
@@ -126,8 +126,6 @@ ul.navlinks li a {
     padding: 1vw; /*~15px at full screen*/
     margin: .3vw; /*~5px at full screen*/
     text-align: center;
-    
-    height: 100%;
 }
 
 #profile-pic {
@@ -161,9 +159,11 @@ ul.navlinks li a {
 #about-me #contact {
     background-color: rgb(var(--hover-bg));
     width: 15%;
-    padding: 5px;
+    padding: .33vw; /*~5px*/
 
-    font-size: 1.05vw;
+    @media screen and (max-width: 800px) {
+    font-size: 1.8vw;
+    }
 }
 #about-me #contact ul {
     background-color: rgb(var(--secondary-bg));
@@ -275,10 +275,13 @@ ul.navlinks li a {
 /* Modal Content/Box */
 .info-expanded {
     background-color: rgb(var(--primary-bg));
+
     margin: 15% auto; /* centered */
     padding: 1.2vw; /*~20px*/
+
     border: .06vw solid rgb(var(--hover-bg));
     border-radius: var(--radius);
+
     width: 80%;
 
     display: flex;
@@ -363,6 +366,7 @@ ul.navlinks li a {
 
 .base-info div:nth-child(2) {
     width: 80%;
+    margin: 1vw;
 }
 
 .base-info button:hover {
