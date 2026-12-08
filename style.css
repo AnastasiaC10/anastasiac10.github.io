@@ -253,7 +253,7 @@ ul.navlinks li a {
 /*during in prof-industry*/
 #prof-industry #during {
     width: 95%;
-    max-height: 90vh;
+    max-height: 80vh;
 
     overflow: auto;
 }
@@ -271,13 +271,17 @@ ul.navlinks li a {
     justify-content: space-evenly;
 
     width: 15%;
-    min-height: 90vh;
+    min-height: 77vh; /*cut off before scrolling begins*/
 
     background-color: rgb(var(--hover-bg));
     
     border-radius: var(--radius);
 
     padding: 1vw;
+    margin: 1vw;
+}
+.imageCol li {
+    margin-top: .5vw;
 }
 .imageCol img {
     width: 100%;
