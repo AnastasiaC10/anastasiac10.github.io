@@ -72,29 +72,26 @@ h5 {
     display: flex;
     justify-content: space-evenly;
     align-items: center;
-    /* gap: 10vw; */
 
     position: sticky;
     top: 0;
-    max-width: 100vw;
 
     color: var(--sec-text);
+    border-bottom: .05vw solid rgb(var(--primary-bg));
 
     z-index: 1;
 
-    min-height: 15vh;
+    min-height: 8vh;
 
-    @media screen and (max-width: 800px) {
+    @media screen and (max-width: 900px) {
         font-size: 1.5vw;
     }
 }
 
 #navIcon {
-    text-align: center;
-
     position: absolute;
     left: 2vw;
-    top: 3vh;
+    top: .5vh;
 
     padding: .6vw;
 }
@@ -161,7 +158,14 @@ ul.navlinks li a {
 
 #profile-pic {
     background-color: rgb(var(--hover-bg));
+    color: var(--sec-text);
+
     width: 15%;
+
+    /*space evenly*/
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
 }
 #profile-pic img {
     width: 100%;
@@ -196,6 +200,11 @@ ul.navlinks li a {
     padding: 15px;
     border-radius: var(--radius);
     height: 70%;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+
 }
 #about-me #contact li {
     display: flex;
@@ -244,6 +253,9 @@ ul.navlinks li a {
 /*during in prof-industry*/
 #prof-industry #during {
     width: 95%;
+    max-height: 90vh;
+
+    overflow: auto;
 }
 .imageCol#left {
     float: left;
@@ -251,11 +263,15 @@ ul.navlinks li a {
 .imageCol#right {
     float: right;
 }
-.imageCol ul {
-    list-style-type: none;
-}
 .imageCol {
+    list-style-type: none;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+
     width: 15%;
+    min-height: 90vh;
 
     background-color: rgb(var(--hover-bg));
     
