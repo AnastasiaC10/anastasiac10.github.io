@@ -74,6 +74,8 @@ h5 {
     top: 0;
 
     color: var(--sec-text);
+
+    z-index: 1;
 }
 
 ul.navlinks {
