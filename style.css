@@ -146,6 +146,7 @@ ul.navlinks li a {
 
 #about-me ul {
     list-style-type: circle;
+    list-style-position: inside;
 }
 #about-me #desc {
     width: 65%;
