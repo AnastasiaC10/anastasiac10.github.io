@@ -213,6 +213,7 @@ ul.navlinks li a {
 /* learn more, prof & industry, where-next */
 #learn-more .content-divs, #prof-industry .content-divs, #where-next .content-divs {
     display: flex;
+    justify-content: space-between;
 
     @media screen and (max-width: 800px) {
         display: initial;
@@ -233,20 +234,20 @@ ul.navlinks li a {
 
     color: var(--sec-text);
 
-    margin: 2vw;
+    /* margin: 2vw; */
 }
 
-/*the values section in learn more*/
+/*tables in learn more*/
 #learn-more table {
-    position: relative;
-    left: 25%;
+    width: 100%;
 }
+
 #learn-more td {
     border-right: .15vw solid var(--sec-text);
     padding-right: .6vw;
     padding-left: .6vw;
 }
-#learn-more tr :nth-child(3) {
+#learn-more tr :last-child {
     border: none; /*remove the line after the last value*/
 }
 

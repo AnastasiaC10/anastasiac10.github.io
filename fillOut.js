@@ -77,7 +77,7 @@ function fillOutGrid(data, section, type) {
 
             let name = Object.keys(current).includes("name") && current.name.length > 0 ? current.name : "Couldn't load name";
             let topic = Object.keys(current).includes("topic") && current.topic.length > 0 ? current.topic : "Couldn't load topic";
-            let description = Object.keys(current).includes("description") && current.description.length > 0 ? current.description : "Couldn't load description";
+            let descriptionPars = Object.keys(current).includes("description") && current.description.length > 0 && current.description[0].length > 0 ? current.description : ["Couldn't load description"];
             let image = Object.keys(current).includes("image") && current.image.length > 0 ? current.image : "./assets/images/placeholder.png";
             let linkInc = Object.keys(current).includes("link") && current.link.length > 0;
             let link;
@@ -94,12 +94,16 @@ function fillOutGrid(data, section, type) {
                 <div>
                     <h4>`+(linkInc ? `<a href="`+link+`"> > `+name+`</a>` : name)+`</h4>
                     <h5>`+topic+`</h5>
-                    <p>
             `;
+
+            let description = ``;
+            for (let i=0; i<descriptionPars.length; i++) {
+                description += `<p>`+descriptionPars[i]+`</p>`;
+            }
             
             let smallInGrid = document.createElement('div');
             smallInGrid.className = "base-info";
-            smallInGrid.innerHTML = startOfDiv+description.slice(0, 55)+"..."+`</p>
+            smallInGrid.innerHTML = startOfDiv+descriptionPars[0].slice(0, 55)+"..."+`</p>
                     
                     <button onclick="openModal('`+type+i+`')">See More</button>
                 </div>
@@ -109,7 +113,7 @@ function fillOutGrid(data, section, type) {
             modal.id = type+i;
             modal.className = "modal";
             modal.innerHTML = `
-                <div class="info-expanded">`+startOfDiv+description+`</p>
+                <div class="info-expanded">`+startOfDiv+description+`
                     </div>
 
                     <span class="close" onclick="closeModal('`+type+i+`')">&times;</span>

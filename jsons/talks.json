@@ -1,21 +1,24 @@
 {
     "content": [
         {
-            "name": "Name",
-            "topic": "topic",
-            "description": "",
+            "name": "Brian Flynn",
+            "topic": "Shannonside Capital",
+            "description": [
+                "Been recruiting since Jan 2023. One of the students they had for R4 has now joined full-time. Development of more modules for AI systems to accelerate human investment research. Residency: design to implementation of AI-assisted anlysis modules. Oversight from Brian Flynn. Remote-first: work anywhere.",
+                "test"
+            ],
             "image": ""
         },
         {
             "name": "",
             "topic": "",
-            "description": "testing the string slicing for the small box display. Is 20 characters too many, too few, or just right?",
+            "description": [""],
             "image": ""
         },
         {
             "name": "name",
             "topic": "topic",
-            "description": "description",
+            "description": "",
             "image": ""
         },
         {
