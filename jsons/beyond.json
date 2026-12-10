@@ -1,34 +1,65 @@
 {
     "content": [
         {
-            "name": "Testing the Link",
-            "topic": "",
-            "description": [""],
-            "image": "",
-            "link": "index.html"
-        },
-        {
-            "name": "",
-            "topic": "",
-            "description": [""],
+            "name": "Robocode Committee",
+            "topic": "Block 1.2: Object Oriented Programming",
+            "description": [
+                "I'm on the committee running a robocode competition for extra credit in our object oriented programming class."
+            ],
             "image": ""
         },
         {
-            "name": "",
-            "topic": "",
-            "description": [""],
+            "name": "Bronze and Silver Gaisce",
+            "link": "https://gaisce.ie/",
+            "description": [
+                "I completed my Bronze and Silver Gaisce"
+            ],
             "image": ""
         },
         {
-            "name": "",
-            "topic": "",
-            "description": [""],
+            "name": "Gold Gaisce",
+            "link": "https://gaisce.ie/",
+            "description": [
+                "I'm currently working on my Gold Gaisce."
+            ],
             "image": ""
         },
         {
-            "name": "",
-            "topic": "",
-            "description": [""],
+            "name": "Irish Girl Guides",
+            "link": "https://irishgirlguides.ie",
+            "topic": "Leader-in-training",
+            "description": [
+                "I volunteer with a local Ladybird (girls aged 5-7) unit every Friday, I'm secretary of my Senior Branch (girls 14-30) unit, and I'm currently training as an Assitant Leader. Once I've had my Assistant Leader Warrant for a year, I can qualify as a full leader."
+            ],
+            "image": ""
+        },
+        {
+            "name": "Lego Hackathon",
+            "link": "https://fll.ie/pages/first-lego-league-challenge",
+            "topic": "Team Member/Mentor",
+            "description": [
+                "This November, me and some of the other girls in my Senior Branch unit competed in the second annual IGG First Lego League Hackathon. We won the Core Values[?] award.",
+                "The hackathon entailed making a robot in one day which could complete 'missions' on the board to earn points, such as closing a skylight or rescuing a keystone species. The robot had to operate completely autonomously for the 2:30 duration of the match."
+            ],
+            "image": ""
+        },
+        {
+            "name": "TECS",
+            "topic": "participant",
+            "link": "https:jointecs.org",
+            "description": [
+                "I participated in TECS last November. The premise of the competition is making as much progress as possible on a project of your choice. I choose to make a Guide Badge Tracker (<a href='#developed'>Details Below</a>). While I didn't win anything, the competition gave me an excuse to make time for my own projects during the Leaving Cert, and was a much needed stress-reliever."
+            ],
+            "image": ""
+        },
+        {
+            "name": "Secondary School Extracurriculars",
+            "topic": "Robotics, Student Council, Debate",
+            "description": [
+                "I was captain of my school robotics team in 2023-24, leading us to the national VEX Robotics competition.",
+                "I was 6th year rep on the student council, bringing student concerns to management and helping out with events like open nights.",
+                "I was a member of the debate team in 2024-25 and 2025-26. We made it to the top sixteen in Concern Debates in 2025, and in 2026 we got the oppurtunity to compete in a senior level MACE Debate."
+            ],
             "image": ""
         }
     ]
