@@ -1,27 +1,64 @@
 {
     "content": [
         {
-            "name": "Brian Flynn",
-            "topic": "Shannonside Capital",
+            "name": "Eóin P. O'Brien",
+            "topic": "His Start-Up Journey",
             "description": [
-                "Been recruiting since Jan 2023. One of the students they had for R4 has now joined full-time. Development of more modules for AI systems to accelerate human investment research. Residency: design to implementation of AI-assisted anlysis modules. Oversight from Brian Flynn. Remote-first: work anywhere.",
-                "test"
+                "Eóin talked to us about his journey as the founder of two tech start-ups, <i>Tracworx</i> and <i>Stokka</i>. His talk was quite inspiring. He and his co-founders began developing <i>Tracworx</i> while still in University her at UL, and he's now launching <i>Stokka</i> while also being a researcher and lecturer.",
+                "He talked to us about the importance of being flexible, communicating with customers, receiving third party feedback, and managing your time.",
+                "Something that surprised me was his views on venture capital funding. He explained the benefits and drawbacks, pointing out the strings attached, which was something I hadn't thought of before.",
+                "Eóin's talk made me consider my actual ability. There are definitely things I've missed out on in the past, because I've been too afraid of losing time. From now on, I'll make sure to properly consider what time I actually have available before making a decision, because it's probably more than I think."
             ],
-            "image": ""
+            "image": "../assets/images/Talks/eóin-o'brien.jpg"
         },
         {
-            "name": "",
-            "topic": "",
-            "description": [""],
-            "image": ""
+            "name": "Dr. Birgit Penzenstadler",
+            "topic": "Her Journey & Sustainability",
+            "description": [
+                "Dr. Penzenstadler talked to us about her journey. She originally wanted to be an artist, and switched to computer science because it offered a Communications Design module. From there, she's explored many different industries and places: researcher, software engineer, yoga instructor, and many more.",
+                "She told us to be flexible, and to take the opportunities we're offered, because we never know where we'll end up. She discouraged us from being close-minded in regards to our future careers, and reminded us that anything is possible.",
+                "She also touched on the Sustainability Awareness Framework, and emphasised the importance of community."
+            ],
+            "image": "../assets/images/Talks/birgit-penzenstadler.jpg"
         },
         {
-            "name": "name",
-            "topic": "topic",
-            "description": "",
-            "image": ""
+            "name": "Dr. George Dierberger",
+            "topic": "Innovation & Start-Ups",
+            "description": [
+                "Dr. Dierberger described innovation as 'creativity + execution', and divided it into three types: incremental, semi-radical, and radical change. The majority of change is incremental, because it's safer, but you learn more from radical change.",
+                "He gave us a few pointers for our future careers, especially relevant for anybody who wants go into the start-up world. A few of them were things others had already said (be flexible, listen to customers, make sure your friends build you up). Others were new: show progress early, be confident when bringing your ideas, and be comfortable with risk.",
+                "Dr. Dierberger then told us the most important part of setting up a start-up: asking yourself whether the idea is feasible. To him, that's really three questions: is it real, can you win, and is it worth it? This was an interesting concept, and one I hadn't seen before."
+            ],
+            "image": "../assets/images/Talks/george-dierberger.jpg"
         },
         {
+            "name": "Gillian Place",
+            "topic": "Her Journey",
+            "description": [
+                "Gillian Place, ISE's Public Engagement Officer, talked to us about how she got here. Her journey, like Dr. Penzenstadler's, was varied, and some of her advice was the same: be open to new experiences and try everything.",
+                "Gillian also gave some practical advice. She explained the idea of a Professional Development Plan, and advised us to be in a good company when making big life changes like marriage or children.",
+                "She also introduced us to the Project Management Triangle, saying that 'everything is a project'. To demonstrate this, she had us build marshmallow and spaghetti towers."
+            ],
+            "image": "../assets/images/Talks/gillian-place.jpg"
+        },
+        {
+            "name": "Sinead English",
+            "topic": "Interviews",
+            "description": [
+                "Sinead English, CEO of Hilt, spoke to us about preparing for Residency Interviews. She covered the main skills we'll need to tackle competency interviews.",
+                "She started off by explaining the point of the 'tell me about yourself' question, then gave examples of key skills and strengths most companies look for, and finished off by emphasising the importance of answering 'why do you want to work here?' properly.",
+                "One of the most important parts of the talk was the STARR method for answering interview questions: Situation, Task, Action, Result, Reflection. She also offered us a format for buying time to think: PRA - pause, repate the question, then answer."
+            ],
+            "image": "../assets/images/Talks/sinead-english.jpg"
+        },
+        {
+            "name": "Brian Flynn",
+            "topic": "Sustainable Competitive Advantage",
+            "description": [
+                "Brian Flynn, founder of Shannonside Capital, started off his talk by describing what a residency at his company was like. He then talked about how his company decides where to invest, and why the companies they invest in are doing well.",
+                "The most important thing about the companies Shannonside Capital invests in is that their advantage is <i>sustainable</i>. Flynn explained the way companies guaranteed this. Part of it is barriers to entry - for example, consumer habit or access to cheap raw materials - because that keeps the market largely undivided. Another part is learning from others' mistakes: FaceBook, for example, learned from MySpace's failures and completely overtook its market."
+            ],
+            "image": "../assets/images/Talks/brian-flynn.jpg"
         }
     ]
 }

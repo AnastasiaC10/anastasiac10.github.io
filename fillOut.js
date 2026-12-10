@@ -88,7 +88,9 @@ function fillOutGrid(data, section, type) {
 
             let startOfDiv = `
                 <div class="content" id="profile-pic">
+                    ~
                     <img src="`+image+`">
+                    ~
                 </div>
                 
                 <div>
