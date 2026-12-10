@@ -76,7 +76,7 @@ function fillOutGrid(data, section, type) {
             let current = contentList[i];
 
             let name = Object.keys(current).includes("name") && current.name.length > 0 ? current.name : "Couldn't load name";
-            let topic = Object.keys(current).includes("topic") && current.topic.length > 0 ? current.topic : "Couldn't load topic";
+            let topic = Object.keys(current).includes("topic") ? current.topic : "";
             let descriptionPars = Object.keys(current).includes("description") && current.description.length > 0 && current.description[0].length > 0 ? current.description : ["Couldn't load description"];
             let image = Object.keys(current).includes("image") && current.image.length > 0 ? current.image : "./assets/images/placeholder.png";
             let linkInc = Object.keys(current).includes("link") && current.link.length > 0;
@@ -94,7 +94,7 @@ function fillOutGrid(data, section, type) {
                 </div>
                 
                 <div>
-                    <h4>`+(linkInc ? `<a href="`+link+`"> > `+name+`</a>` : name)+`</h4>
+                    <h4>`+(linkInc ? `<a target="_blank" href="`+link+`"> > `+name+`</a>` : name)+`</h4>
                     <h5>`+topic+`</h5>
             `;
 
