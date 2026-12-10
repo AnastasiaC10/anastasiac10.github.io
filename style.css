@@ -15,6 +15,7 @@
 
 /*overall rules*/
 * {
+    box-sizing: border-box;
     max-width: 100%;
 }
 body {
@@ -142,7 +143,7 @@ ul.navlinks li a {
 
 /* general section rules */
 .sections {
-    margin: 0.4vw; /*~8px, which is default for body*/
+    margin: 8px; /*default for body*/
     
     margin-bottom: .66vw;
     clear: both;
@@ -151,8 +152,10 @@ ul.navlinks li a {
 .sections .content {
     float: left;
     border-radius: var(--radius);
+
     padding: 1vw; /*~15px at full screen*/
     margin: .3vw; /*~5px at full screen*/
+
     text-align: center;
 }
 
@@ -222,19 +225,13 @@ ul.navlinks li a {
 
 #learn-more div, #prof-industry div, #where-next div {
     width: 100%;
-
-    @media screen and (max-width: 800px) {
-        width: 95%;
-    }
 }
 
-#learn-more .content-divs div, #prof-industry .content-divs div, #prof-industry #during, #where-next .content-divs div {
+#learn-more .content-divs div, #learn-more #skills-interests, #prof-industry .content-divs div, #prof-industry #during, #where-next .content-divs div {
     background-color: rgb(var(--secondary-bg));
     border: .15vw dashed var(--prim-text);
 
     color: var(--sec-text);
-
-    /* margin: 2vw; */
 }
 
 /*tables in learn more*/
@@ -251,12 +248,13 @@ ul.navlinks li a {
     border: none; /*remove the line after the last value*/
 }
 
-/* bio, values in learn more*/
-
+/*skills & interests in learn more*/
+#learn-more #skills-interests, #prof-industry #during {
+    margin-bottom: 16px; /*to give space between the bottom and the line*/
+}
 
 /*during in prof-industry*/
 #prof-industry #during {
-    width: 95%;
     max-height: 80vh;
 
     overflow: auto;
