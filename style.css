@@ -214,7 +214,7 @@ ul.navlinks li a {
 }
 
 /* learn more, prof & industry, where-next */
-#learn-more .content-divs, #prof-industry .content-divs, #where-next .content-divs {
+#prof-industry .content-divs, #where-next .content-divs {
     display: flex;
     justify-content: space-between;
 
@@ -227,7 +227,7 @@ ul.navlinks li a {
     width: 100%;
 }
 
-#learn-more .content-divs div, #learn-more #skills-interests, #prof-industry .content-divs div, #prof-industry #during, #where-next .content-divs div {
+#learn-more div.content, #prof-industry .content-divs div, #prof-industry #during, #where-next .content-divs div {
     background-color: rgb(var(--secondary-bg));
     border: .15vw dashed var(--prim-text);
 
@@ -248,7 +248,7 @@ ul.navlinks li a {
     border: none; /*remove the line after the last value*/
 }
 
-/*skills & interests in learn more*/
+/*skills & interests in learn more, during in prof-industry*/
 #learn-more #skills-interests, #prof-industry #during {
     margin-bottom: 16px; /*to give space between the bottom and the line*/
 }
