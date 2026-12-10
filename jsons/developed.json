@@ -1,9 +1,50 @@
 {
     "content": [
         {
-            "name": "",
-            "topic": "",
-            "description": [""],
+            "name": "Hardware Reporter",
+            "link": "https://github.com/hyggg222/co-hardware-reporter",
+            "topic": "Block 1.1: Computer Organisation",
+            "description": [
+                "A java program which reports on the hardware of a Linux machine. It can report either as text in the console, a .txt file, or a webpage.",
+                "I handled the CPU and PCI classes, as well as the code for the webpage display."
+            ],
+            "image": ""
+        },
+        {
+            "name": "Astro Blog",
+            "link": "https://github.com/AnastasiaC10/cs4421-astro-blog",
+            "topic": "Block 1.1: DevOps",
+            "description": [
+                "An astro blog, made using DevOps principles. The blog itself is fairly simple, the setup was the important part.",
+                "When making the blog, I learned how to use git and github, AWS, and Docker. I also learned how to do rollbacks and how to use common testing APIs[?] like lint."
+            ],
+            "image": ""
+        },
+        {
+            "name": "Guide Badge Tracker",
+            "link": "https://github.com/AnastasiaC10/Guide-Badge-Tracker",
+            "topic": "TECS Project",
+            "description": [
+                "A python program that helps people track progress on Guides badges. As I said above, I like to solve problems, and a problem I had was the inefficieny of using the Senior Branch badge book. It's incomplete, and there's no easy way to track your progress.",
+                "The program enables filtering by branch, duplicate and completion. You can easily view and record which requirements you've completed, and how close you are to finishing the badge."
+            ],
+            "image": ""
+        },
+        {
+            "name": "Nonogram Generator",
+            "link": "https://github.com/AnastasiaC10/Nonogram-Generator",
+            "description": [
+                "A nonogram is a puzzle game where you colour a grid based on the numbers around its edges. I really enjoy playing them, so I decided to try my hand at making a webpage to generate them.",
+                "I used javascript to generate and display the nonograms, as well as to give hints and set difficulty levels"
+            ],
+            "image": ""
+        },
+        {
+            "name": "HackerRank",
+            "description": [
+                "Java: Silver Level",
+                "Python: Bronze Level"
+            ],
             "image": ""
         }
     ]
