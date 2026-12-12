@@ -190,6 +190,7 @@ function fillOutGoals(goalData) {
 
         if (why.length == 0 && how.length == 0) {
             why = "Couldn't load description";
+            how = why;
         }
 
         //add it to the list
@@ -204,8 +205,8 @@ function fillOutGoals(goalData) {
                 <div>
                     <h4>`+goal+`</h4>
                     <h5> Deadline: `+deadline+`</h5>
-                    <p>`+why+`</p>
-                    <p>`+how+`</p>
+                    <p><b>Why:</b> `+why+`</p>
+                    <p><b>How:</b> `+how+`</p>
                 </div>
                 <span class="close" onclick="closeModal('goal`+(i+1)+`')">&times</span>
             </div>

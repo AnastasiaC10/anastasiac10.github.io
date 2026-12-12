@@ -1,10 +1,34 @@
 {
     "goals": [
         {
-            "goal": "test",
-            "deadline": "05-10-2027",
-            "why": "",
-            "how": ""
+            "goal": "Make another, less class-specific professional portfolio",
+            "deadline": "31-12-2026",
+            "why": "I want a place to show off my projects specifically, not one tailor-built for class. I'd also like to learn how to use a custom domain name, and possibly set up sub-domains.",
+            "how": "I'll start with this portfolio, and remove the irrelevant bits. I'll also make it cleaner. I need to tidy up some of the styling I didn't have time for, put everything in jsons, rather than having things scattered around a html file, and pull my bio straight from my GitHub README. I'll also make my GitHub README look more professional. Once the website is ready, I'll learn how to use a custom domain, and publish it."
+        },
+        {
+            "goal": "Take Gillian Place's advice and make a Professional Development Plan",
+            "deadline": "31-01-2027",
+            "why": "As of right now, I'm not really sure what I want to do with my career beyond the very broad category of 'software engineer'. Having a clearer idea of my career goals right now will help inform where I go on residency over the summer.",
+            "how": "I'll sit down over Christmas and do some proper research into job oppurtunities, and then in January I'll talk to some of the older students who have done residencies in places that look interesting to me."
+        },
+        {
+            "goal": "Build and publish a project with accounts",
+            "deadline": "31-01-2027",
+            "why": "Learning how accounts and log-ins work is something I'm interested in that I keep putting off in favour of easier projects. I think knowing how it works will be a great help in my future career.",
+            "how": "First, I need to pick a project. I'll probably extend something I've already built, like my guide badge tracker or nonogram generator, so that I don't get distracted by the bits I already know how to do. Then, I'll set dedicate some time for it each week, set up a github repo, and get to work."
+        },
+        {
+            "goal": "Finish my Assistant Leader training",
+            "deadline": "01-03-2027",
+            "why": "Although at first glance this might seem unrelated to my career, the qualities focused on in leader training are relevant in general life. Besides that, guiding is an integral part of my life. I want to be as involved in it as possible.",
+            "how": "To gain an Assistant Leader Warrant, you have to make your promise, be familiar with various books and resources, complete trainings, and help out with meetings. I need to read the books and submit some forms, and then I can start on my full leader training."
+        },
+        {
+            "goal": "Finish my Gold Gaisce",
+            "deadline": "28-02-2028",
+            "why": "Having all three gaisces done will demonstrate to employers that I have dedication and that I work hard.",
+            "how": "I need to do about five more weeks of volunteering and ten more of walking. Then, I need to plan a four day residential project and a seperate four day, five night 80km hike. After that, I'll compile all of my photos, notes, and record sheets into one portfolio and submit it to my PAL before March 2028."
         }
     ]
 }
