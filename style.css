@@ -159,7 +159,7 @@ ul.navlinks li a {
     text-align: center;
 }
 
-#profile-pic {
+#profile-pic, #where-next #profile-pic {
     background-color: rgb(var(--hover-bg));
     color: var(--sec-text);
 
@@ -292,7 +292,7 @@ ul.navlinks li a {
 #where-next .modals {
     width: 0%;
 }
-#where-next #goals li:hover {
+#where-next li:hover {
     cursor: pointer;
     background-color: rgb(var(--hover-bg));
 }

@@ -1,0 +1,50 @@
+{
+    "resources": [
+        {
+            "title": "Invisible Women",
+            "author": "Caroline Criado Pérez",
+            "format": "Book",
+            "image": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1617113740i/41104077.jpg",
+            "read": "Read",
+            "explanation": "Pérez points out the invisible bias towards men governing everything. I haven't been able to look at the world the same since - even the most innocuous things were designed with the idea that men are the default."
+        },
+        {
+            "title": "Legacy of Violence: A History of the British Empire",
+            "author": "Caroline Elkins",
+            "format": "Book",
+            "image": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1619129916i/57822882.jpg",
+            "read": "Read",
+            "explanation": "Elkins uncovers the origins of the British Empire, the ways it kept its power, and how it was lost. This book examines the atrocities the British empire committed, why people went along with it, and the lasting effects of British rule on its colonies."
+        },
+        {
+            "title": "The Creative Writing Coursebook",
+            "author": "Julia Bell and Paul Magrs",
+            "format": "Book",
+            "image": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1328845371i/644586.jpg",
+            "read": "Read",
+            "explanation": "A collection of lessons and exercises from various writers in various styles. This book really helped my writing."
+        },
+        {
+            "title": "Schott's Original Miscellany",
+            "author": "Ben Schott",
+            "format": "Book",
+            "image": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1440553321i/40700.jpg",
+            "read": "Read",
+            "explanation": "Schott's Miscellany is a helpful book to have if you want to learn about literally anything. It's an interesting collection of random knowledge."
+        },
+        {
+            "title": "Designing Your Life",
+            "author": "Bill Burnett and Dave Evans",
+            "format": "Book",
+            "image": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1476133952i/26046333.jpg",
+            "explanation": "This is a book about figuring out what you want and how to get it, which aligns with one of my development goals. It was recommended during our Personal Development Planning workshop."
+        },
+        {
+            "title": "Atomic Habits",
+            "author": "James Clear",
+            "format": "Book",
+            "explanation": "This is a book about building new habits and sticking to them, even with little time available. I think that skill will stand to me, especially as the year comes to an end. It was recommended during our Personal Development Planning workshop.",
+            "image": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1655988385i/40121378.jpg"
+        }
+    ]
+}

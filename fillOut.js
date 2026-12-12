@@ -45,13 +45,22 @@ async function loadData() {
         goalsData = {};
     }
 
+    let resourcesData = {};
+    try {
+        const response = await fetch("../jsons/resources.json");
+        resourcesData = await response.json();
+    } catch(error) {
+        resourcesData = {};
+    }
+
     fillOutGrid(talksData, talksSection, "talk");
     fillOutGrid(beyondData, beyondSection, "beyond");
     fillOutGrid(developedData, developedSection, "developed");
 
     fillOutImages(tinesImages, tinesSection);
 
-    fillOutGoals(goalsData)
+    fillOutGoals(goalsData);
+    fillOutResources(resourcesData);
 }
 
 function fillOutGrid(data, section, type) {
@@ -182,6 +191,10 @@ function fillOutGoals(goalData) {
     let list = document.getElementById("where-next").getElementsByTagName("ol")[1];
     let modals = document.getElementById("where-next").getElementsByClassName("modals")[0];
 
+    if (goals.length == 0) {
+        list.innerText = "Error: couldn't load goals";
+    }
+
     for (let i=0; i < goals.length; i++) {
         let goal = Object.keys(goals[i]).includes("goal") && goals[i].goal.length > 0 ? goals[i].goal : "Couldn't load goal";
         let deadline = Object.keys(goals[i]).includes("deadline") && goals[i].deadline.length > 0 ? goals[i].deadline : "Couldn't load deadline";
@@ -215,6 +228,56 @@ function fillOutGoals(goalData) {
         let modal = document.createElement("div");
         modal.className = "modal";
         modal.id = "goal"+(i+1);
+        modal.innerHTML = modalInner;
+        modals.append(modal);
+    }
+}
+
+function fillOutResources(resourceData) {
+    let resources = Object.keys(resourceData).includes("resources") ? resourceData.resources : [];
+    let list = document.getElementById("where-next").getElementsByTagName("ol")[0];
+    let modals = document.getElementById("where-next").getElementsByClassName("modals")[0];
+
+    if (resources.length == 0) {
+        list.innerText = "Error: couldn't load resources";
+    }
+
+    for (let i=0; i < resources.length; i++) {
+        let title = Object.keys(resources[i]).includes("title") && resources[i].title.length > 0 ? resources[i].title : "Couldn't load title";
+        let author = Object.keys(resources[i]).includes("author") && resources[i].author.length > 0 ? resources[i].author : "Couldn't load author";
+        let format = Object.keys(resources[i]).includes("format") && resources[i].format.length > 0 ? resources[i].format : "Couldn't load format";
+        let read = Object.keys(resources[i]).includes("read") && resources[i].format.length > 0 ? resources[i].read : "Unread";
+        let explanation = Object.keys(resources[i]).includes("explanation") && resources[i].explanation.length > 0 ? resources[i].explanation : "Couldn't load explanation";
+        let image = Object.keys(resources[i]).includes("image") && resources[i].image.length > 0 ? resources[i].image : "../assets/images/placeholder.png";
+
+        //add it to the list
+        let item = document.createElement("li");
+        item.setAttribute("onclick", "openModal('resource"+(i+1)+"')");
+        item.append(title+` by `+author);
+        list.append(item);
+
+        //make a modal for it
+        let modalInner = `
+            <div class="info-expanded">
+                <div class="content" id="profile-pic">
+                    ~
+                    <img src="`+image+`">
+                    ~
+                </div>
+                <div class="talk-desc">
+                    <h4 style="display: inline">`+title+`</h4>
+                    <h6 style="display: inline">by `+author+`</h6>
+                    <h5>`+read+`, `+format+`</h5>
+                    <p>`+explanation+`</p>
+                </div>
+                <span class="close" onclick="closeModal('resource`+(i+1)+`')">&times</span>
+            </div>
+        `;
+
+        console.log(i);
+        let modal = document.createElement("div");
+        modal.className = "modal";
+        modal.id = "resource"+(i+1);
         modal.innerHTML = modalInner;
         modals.append(modal);
     }
