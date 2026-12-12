@@ -39,6 +39,7 @@
         {
             "name": "Nonogram Generator",
             "link": "https://github.com/AnastasiaC10/Nonogram-Generator",
+            "topic": "personal project",
             "description": [
                 "A nonogram is a puzzle game where you colour a grid based on the numbers around its edges. I really enjoy playing them, so I decided to try my hand at making a webpage to generate them.",
                 "I used javascript to generate and display the nonograms, as well as to give hints and set difficulty levels",
