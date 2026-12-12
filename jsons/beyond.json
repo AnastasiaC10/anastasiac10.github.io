@@ -48,12 +48,21 @@
         {
             "name": "TECS",
             "topic": "Participant",
-            "link": "https:jointecs.org",
+            "link": "https://jointecs.org",
             "description": [
                 "I participated in TECS last November. The premise of the competition is making as much progress as possible on a project of your choice.",
                 " I choose to make a Guide Badge Tracker (<a href='#developed'>Details Below</a>). While I didn't win anything, the competition gave me an excuse to make time for my own projects during the Leaving Cert, and was a much needed stress-reliever. I suspect it was a factor in my Computer Science H1, as well."
             ],
             "image": "../assets/images/Beyond/badges-on-desk.jpeg"
+        },
+        {
+            "name": "ForceField",
+            "topic": "Patch, 2024 Cohort",
+            "description": [
+                "I participated in Patch Summer Accelerator in 2024. My team and I made a device which attaches to the back of a hurling or camogie helmet and calculates concussion risk.",
+                "The Patch summer accelerator introduced me to the world of start-ups and Immersive Software Engineering, and I'm incredibly glad I decided to participate."
+            ],
+            "image": "../assets/images/Beyond/ForceField.png"
         },
         {
             "name": "Secondary School Extracurriculars",
