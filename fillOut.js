@@ -55,15 +55,15 @@ async function loadData() {
 }
 
 function fillOutGrid(data, section, type) {
-    //important bits
+    //main bits
     const contentList = Object.keys(data).includes("content") ? data.content : ["No content found"];
     const numCells = contentList.length;
     // console.log(numCells);
 
     const numRows = Math.ceil(numCells/2);
 
-    if (numCells == 1 && contentList[0] === "No talks found") { //if there isn't any content
-        console.log("error: no talks found");
+    if (numCells == 1 && contentList[0] == "No content found") { //if there isn't any content
+        console.log("error: no content found");
         section.innerHTML = "<p><b>Error</b>: " + contentList[0] + "</p>";
     } else {
         for (let i = 0; i<numRows; i++) { //make rows
@@ -81,6 +81,7 @@ function fillOutGrid(data, section, type) {
             let image = Object.keys(current).includes("image") && current.image.length > 0 ? current.image : "./assets/images/placeholder.png";
             let linkInc = Object.keys(current).includes("link") && current.link.length > 0;
             let link;
+            let footnotesList = Object.keys(current).includes("footnotes") ? current.footnotes : [""];
 
             if (linkInc) {
                 link = current.link;
@@ -93,7 +94,7 @@ function fillOutGrid(data, section, type) {
                     ~
                 </div>
                 
-                <div>
+                <div class="talk-desc">
                     <h4>`+(linkInc ? `<a target="_blank" href="`+link+`"> > `+name+`</a>` : name)+`</h4>
                     <h5>`+topic+`</h5>
             `;
@@ -102,6 +103,12 @@ function fillOutGrid(data, section, type) {
             for (let i=0; i<descriptionPars.length; i++) {
                 description += `<p>`+descriptionPars[i]+`</p>`;
             }
+
+            let footnotes = `<ul class="footnotes">`;
+            for (let i=0; i<footnotesList.length; i++) {
+                footnotes += `<li>`+footnotesList[i]+`</li>`;
+            }
+            footnotes += `</ul>`;
             
             let smallInGrid = document.createElement('div');
             smallInGrid.className = "base-info";
@@ -115,7 +122,7 @@ function fillOutGrid(data, section, type) {
             modal.id = type+i;
             modal.className = "modal";
             modal.innerHTML = `
-                <div class="info-expanded">`+startOfDiv+description+`
+                <div class="info-expanded">`+startOfDiv+description+footnotes+`
                     </div>
 
                     <span class="close" onclick="closeModal('`+type+i+`')">&times;</span>

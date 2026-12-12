@@ -42,8 +42,12 @@ ol {
 }
 
 a {
-    text-decoration: none;
+    /* text-decoration: none; */
     color: var(--sec-text);
+}
+
+#navIcon, .themesIcon a, .navlinks a, #contact a, #resources a, .talk-desc h4 a {
+    text-decoration: none;
 }
 a:hover {
     background-color: rgb(var(--hover-bg));
@@ -60,10 +64,6 @@ h5 {
     width: 1.5vw;
     height: 1.5vw;
     padding: .3vw;
-}
-.icon a {
-    text-decoration: none;
-    color: var(--sec-text);
 }
 
 /* navbar */
@@ -111,7 +111,7 @@ ul.navlinks li a {
     padding: .6vw;
 }
 
-#themesIcon {
+.themesIcon {
     padding: .6vw;
 }
 
@@ -172,7 +172,6 @@ ul.navlinks li a {
 }
 #profile-pic img {
     width: 100%;
-    height: auto;
 }
 
 
@@ -348,6 +347,15 @@ ul.navlinks li a {
 
 .info-expanded .talk-desc {
     width: 80%;
+}
+
+.info-expanded .footnotes {
+    font-size: small;
+    display: flex;
+    
+    li {
+        padding-right: 5px;
+    }
 }
 
 /* The Close Button */
