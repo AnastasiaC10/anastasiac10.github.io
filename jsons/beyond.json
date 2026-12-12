@@ -1,35 +1,70 @@
 {
     "content": [
         {
-            "name": "Testing the Link",
-            "topic": "",
-            "description": "",
-            "image": "",
-            "link": "index.html"
+            "name": "Robocode Committee",
+            "topic": "Block 1.2: Object Oriented Programming",
+            "description": [                
+                "I'm on the committee running a robocode competition for extra credit in our object oriented programming class. My role is 'Rules Keeper', a fairly fancy title for keeping notes on the rules and making sure non-committee memebers stay up to date on them.",
+                "Through this role, I've improved my communication skills."
+            ],
+            "image": "../assets/images/Beyond/robocode.png"
         },
         {
-            "name": "",
-            "topic": "",
-            "description": "",
-            "image": ""
+            "name": "Gaisce: The President's Award",
+            "link": "https://gaisce.ie/",
+            "topic": "Bronze, Silver and Gold",
+            "description": [
+                "I completed my Bronze and Silver Gaisce, and I'm currently working on my Gold Gaisce. The bronze took just over a year to complete, the silver took two, and the gold should take about the same. I'm just over a year into my gold now, and about 2/3 of the way through it.",
+                "Doing Gaisce gave me an oppurtunity not only to get involved in my local community, but also to improve my skills in areas I'm passionate about like programming, writing, and craft."
+            ],
+            "image": "../assets/images/Beyond/silver-gaisce.jpeg"
         },
         {
-            "name": "",
-            "topic": "",
-            "description": "",
-            "image": ""
+            "name": "Irish Girl Guides",
+            "link": "https://irishgirlguides.ie",
+            "topic": "Member, Leader-in-training",
+            "description": [
+                "I volunteer with a local Ladybird* unit every Friday, I'm secretary of my Senior Branch** unit, and I'm currently training as an Assitant Leader. Once I've had my Assistant Leader Warrant for a year, I can qualify as a full leader.",
+                "Without me and the other leader-in-training, the Ladybirds wouldn't have enough leaders to run meetings, and would have to shut down. Knowing how much of an impact my volunteering has on the girls in the unit really encourages me to stay involved.",
+                "My involvement with IGG has taught me a lot over the years, but I the biggest lesson is how to get along with people different to you. There's such a diverse array of girls involved in guiding, so it's a really important skill to have."
+            ],
+            "footnotes": [
+                "*ages 5-7",
+                "**ages 14-30"
+            ],
+            "image": "../assets/images/Beyond/guides-group.jpeg"
         },
         {
-            "name": "",
-            "topic": "",
-            "description": "",
-            "image": ""
+            "name": "Lego Hackathon",
+            "link": "https://fll.ie/pages/first-lego-league-challenge",
+            "topic": "08-11-2026",
+            "description": [
+                "This November, me and some of the other girls in my Senior Branch unit competed in the second annual IGG First Lego League Hackathon. We won the Core Values award. The hackathon entailed making a robot in one day which could complete 'missions' on the board to earn points, such as closing a skylight or rescuing a keystone species. The robot had to operate completely autonomously for the 2:30 duration of the match.",
+                "I was on a team with some younger girls from my unit. I handled most of the actual programming for the robot, and they did most of the building. We chose which missions to tackle and in which order together, as well as brainstorming how we would handle them.",
+                "The hackathon, like the <a href='#prof-industry'>Tines hackathon</a> detailed above, taught me the importance of time management. It was important that we didn't spend too much time on the brainstorming at the cost of building, programming, and testing. It also improved my problem-solving skills, as we didn't see the missions until the day."
+            ],
+            "image": "../assets/images/Beyond/fll.png"
         },
         {
-            "name": "",
-            "topic": "",
-            "description": "",
-            "image": ""
+            "name": "TECS",
+            "topic": "Participant",
+            "link": "https:jointecs.org",
+            "description": [
+                "I participated in TECS last November. The premise of the competition is making as much progress as possible on a project of your choice.",
+                " I choose to make a Guide Badge Tracker (<a href='#developed'>Details Below</a>). While I didn't win anything, the competition gave me an excuse to make time for my own projects during the Leaving Cert, and was a much needed stress-reliever. I suspect it was a factor in my Computer Science H1, as well."
+            ],
+            "image": "../assets/images/Beyond/badges-on-desk.jpeg"
+        },
+        {
+            "name": "Secondary School Extracurriculars",
+            "topic": "Robotics, Student Council, Debate, Green Schools",
+            "description": [
+                "I was captain of my school robotics team in 2023-24, leading us to the national VEX Robotics competition. I was also a member of the team in 2022-23. Both years, we won the Judges Award at the regional level, and in the second year it was my autonomous code which helped to secure that.",
+                "I was 6th year rep on the student council, bringing student concerns to management and helping out with events like open nights and the school musical.",
+                "I was a member of the debate team in 2024-25 and 2025-26. We made it to the top sixteen in Concern Debates in 2025, and in 2026 we got the oppurtunity to compete in a senior level MACE Debate.",
+                "I was secretary of the Green Schools committee 2023-25, and a member every other year. Our school earned all but one of the green flags."
+            ],
+            "image": "../assets/images/Beyond/judges-award.jpeg"
         }
     ]
 }

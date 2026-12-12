@@ -15,6 +15,7 @@
 
 /*overall rules*/
 * {
+    box-sizing: border-box;
     max-width: 100%;
 }
 body {
@@ -41,8 +42,12 @@ ol {
 }
 
 a {
-    text-decoration: none;
+    /* text-decoration: none; */
     color: var(--sec-text);
+}
+
+#navIcon, .themesIcon a, .navlinks a, #contact a, #resources a, .talk-desc h4 a {
+    text-decoration: none;
 }
 a:hover {
     background-color: rgb(var(--hover-bg));
@@ -59,10 +64,6 @@ h5 {
     width: 1.5vw;
     height: 1.5vw;
     padding: .3vw;
-}
-.icon a {
-    text-decoration: none;
-    color: var(--sec-text);
 }
 
 /* navbar */
@@ -110,7 +111,7 @@ ul.navlinks li a {
     padding: .6vw;
 }
 
-#themesIcon {
+.themesIcon {
     padding: .6vw;
 }
 
@@ -142,7 +143,7 @@ ul.navlinks li a {
 
 /* general section rules */
 .sections {
-    margin: 0.4vw; /*~8px, which is default for body*/
+    margin: 8px; /*default for body*/
     
     margin-bottom: .66vw;
     clear: both;
@@ -151,12 +152,14 @@ ul.navlinks li a {
 .sections .content {
     float: left;
     border-radius: var(--radius);
+
     padding: 1vw; /*~15px at full screen*/
     margin: .3vw; /*~5px at full screen*/
+
     text-align: center;
 }
 
-#profile-pic {
+#profile-pic, #where-next #profile-pic {
     background-color: rgb(var(--hover-bg));
     color: var(--sec-text);
 
@@ -169,7 +172,6 @@ ul.navlinks li a {
 }
 #profile-pic img {
     width: 100%;
-    height: auto;
 }
 
 
@@ -211,8 +213,9 @@ ul.navlinks li a {
 }
 
 /* learn more, prof & industry, where-next */
-#learn-more .content-divs, #prof-industry .content-divs, #where-next .content-divs {
+#prof-industry .content-divs, #where-next .content-divs {
     display: flex;
+    justify-content: space-between;
 
     @media screen and (max-width: 800px) {
         display: initial;
@@ -221,38 +224,36 @@ ul.navlinks li a {
 
 #learn-more div, #prof-industry div, #where-next div {
     width: 100%;
-
-    @media screen and (max-width: 800px) {
-        width: 95%;
-    }
 }
 
-#learn-more .content-divs div, #prof-industry .content-divs div, #prof-industry #during, #where-next .content-divs div {
+#learn-more div.content, #prof-industry .content-divs div, #prof-industry #during, #where-next .content-divs div {
     background-color: rgb(var(--secondary-bg));
     border: .15vw dashed var(--prim-text);
 
     color: var(--sec-text);
-
-    margin: 2vw;
 }
 
-/*the values section in learn more*/
+/*tables in learn more*/
 #learn-more table {
-    position: relative;
-    left: 25%;
+    width: 100%;
 }
+
 #learn-more td {
     border-right: .15vw solid var(--sec-text);
     padding-right: .6vw;
     padding-left: .6vw;
 }
-#learn-more tr :nth-child(3) {
+#learn-more tr :last-child {
     border: none; /*remove the line after the last value*/
+}
+
+/*skills & interests in learn more, during in prof-industry*/
+#learn-more #skills-interests, #prof-industry #during {
+    margin-bottom: 16px; /*to give space between the bottom and the line*/
 }
 
 /*during in prof-industry*/
 #prof-industry #during {
-    width: 95%;
     max-height: 80vh;
 
     overflow: auto;
@@ -291,7 +292,7 @@ ul.navlinks li a {
 #where-next .modals {
     width: 0%;
 }
-#where-next #goals li:hover {
+#where-next li:hover {
     cursor: pointer;
     background-color: rgb(var(--hover-bg));
 }
@@ -346,6 +347,15 @@ ul.navlinks li a {
 
 .info-expanded .talk-desc {
     width: 80%;
+}
+
+.info-expanded .footnotes {
+    font-size: small;
+    display: flex;
+    
+    li {
+        padding-right: 5px;
+    }
 }
 
 /* The Close Button */

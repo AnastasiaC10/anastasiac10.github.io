@@ -1,10 +1,62 @@
 {
     "content": [
         {
-            "name": "",
-            "topic": "",
-            "description": "",
-            "image": ""
+            "name": "Astro Blog",
+            "link": "https://github.com/AnastasiaC10/cs4421-astro-blog",
+            "topic": "Block 1.1: DevOps",
+            "description": [
+                "An astro blog, made using DevOps principles. The blog itself is fairly simple, because learning the software development lifecycle was the important part.",
+                "When making the blog, I learned how to use git and github, AWS, and Docker. I also learned how to do rollbacks and how to use common testing APIs like lint.",
+                "I've made sure to apply the software development lifecycle in all of my other projects since we started DevOps."
+            ],
+            "image": "../assets/images/Developed/devops.png"
+        },
+        {
+            "name": "Hardware Reporter",
+            "link": "https://github.com/hyggg222/co-hardware-reporter",
+            "topic": "Block 1.1: Computer Organisation",
+            "description": [
+                "A java program which reports on the hardware of a Linux machine. It can report either as text in the console, a .txt file, or a webpage.",
+                "I handled the CPU and PCI classes, as well as the code for the webpage display. The CPU and PCI classes used java I already understood, but for the webpage export I had to learn how to export to json using a Makefile, then fetch and use that json using Javascript. I'm glad I took on the export, because knowing how to work with json has saved me a lot of time filiing out this portfolio.",
+                "Given more time, I would have liked to have done a bit more with the project. It would have been nice to have examined how threading affected CPU and memory usage, for example."
+            ],
+            "image": "../assets/images/Developed/computer.png"
+        },
+        {
+            "name": "Guide Badge Tracker",
+            "link": "https://github.com/AnastasiaC10/Guide-Badge-Tracker",
+            "topic": "TECS Project",
+            "description": [
+                "As I said above, I like to solve problems, and a problem I had was the inefficieny of using the Senior Branch badge book. It's incomplete, and there's no easy way to track your progress. So, I made a python program that helps people track progress on Guides badges.",
+                "The program enables filtering by branch, duplicate and completion. You can easily view and record which requirements you've completed, and how close you are to finishing the badge. To do this I used python, pandas and a CSV file of badges.",
+                "If I ever revisit this project, I'll try to make it a bit cleaner, and add functionality to track the Diva* pins."
+            ],
+            "footnotes": [
+                "*A pin you get for completing 20 badges from any branch"
+            ],
+            "image": "../assets/images/Beyond/badges-on-desk.jpeg"
+        },
+        {
+            "name": "Nonogram Generator",
+            "link": "https://github.com/AnastasiaC10/Nonogram-Generator",
+            "topic": "personal project",
+            "description": [
+                "A nonogram is a puzzle game where you colour a grid based on the numbers around its edges. I really enjoy playing them, so I decided to try my hand at making a webpage to generate them.",
+                "I used javascript to generate and display the nonograms, as well as to give hints and set difficulty levels",
+                "The logic and problem solving I needed to make this webpage come in handy all the time. The javascript knowledge is needed less often, but isn't any less handy.",
+                "At some point, I intend to put it up online somewhere, but before that I'll definitely need to update the styling. I prioritised functionality, and you can tell."
+            ],
+            "image": "../assets/images/Developed/nonogram.png"
+        },
+        {
+            "name": "HackerRank",
+            "description": [
+                "Since September, I've been using HackerRank to improve my programming skills. Working on the little problems is definitely helping me understand code more.",
+                "I've also been using it to practice technical interviews, in preparation for residency interviews.",
+                "Java: Silver Level",
+                "Python: Bronze Level"
+            ],
+            "image": "../assets/images/Developed/hackerrank.png"
         }
     ]
 }
