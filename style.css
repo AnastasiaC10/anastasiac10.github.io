@@ -81,9 +81,8 @@ a {
 #navIcon, .navlinks a, #contact a, #resources a, .talk-desc h4 a {
     text-decoration: none;
 }
-a:hover { /*.themesIcon:hover, #themesMenu li:hover*/
+a:hover {
     background-color: rgb(var(--hover-bg));
-    cursor: pointer;
 }
 
 h1, h2, h3, h4, h5, h6 { /*make sure it's capitalized even if I forget*/
@@ -144,8 +143,29 @@ ul.navlinks li a {
     padding: .6vw;
 }
 
-#themesMenu {
-    /*look nice*/
+#themesMenu {    
+    background-color: rgb(var(--secondary-bg));
+    color: var(--sec-text);
+
+    font-family: 'Courier New', Courier, monospace;
+    font-size: medium;
+
+    border: none;
+
+    @media screen and (max-width: 800px) {
+        font-size: smaller;
+        max-width: 50px;
+    }
+}
+#themesMenu:hover {
+    background-color: rgb(var(--hover-bg));
+    cursor: pointer;
+}
+#themesMenu>option:checked { /*highlight the currently selected option*/
+    background-color: rgb(var(--hover-bg));
+}
+#themesMenu>option {
+    background-color: rgb(var(--secondary-bg));
 }
 
 /* footer */
