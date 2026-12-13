@@ -7,6 +7,12 @@
             "how": "I'll start with this portfolio, and remove the irrelevant bits. I'll also make it cleaner. I need to tidy up some of the styling I didn't have time for, put everything in jsons, rather than having things scattered around a html file, and pull my bio straight from my GitHub README. I'll also make my GitHub README look more professional. Once the website is ready, I'll learn how to use a custom domain, and publish it."
         },
         {
+            "goal": "Complete the Library Assignment Toolkit",
+            "deadline": "31-01-2027",
+            "why": "I intended to complete assignment toolkit before submitting this portfolio, but ran out of time with other exams and projects. It's designed to help all students, but especially new students, complete assignments, so it should stand to me in future.",
+            "how": "I've enrolled in the course. According to the introductory slide, each lesson should take about half an hour, so I'll chip away at it over the next two months."
+        },
+        {
             "goal": "Take Gillian Place's advice and make a Professional Development Plan",
             "deadline": "31-01-2027",
             "why": "As of right now, I'm not really sure what I want to do with my career beyond the very broad category of 'software engineer'. Having a clearer idea of my career goals right now will help inform where I go on residency over the summer.",
