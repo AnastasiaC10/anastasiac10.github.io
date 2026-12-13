@@ -1,7 +1,9 @@
 /*!all colours must be ok for colourblindness and/or have more accessible options clearly available!*/
 
 /*variables*/
-:root {
+:root { /*default theme*/
+    color-scheme: light;
+
     --primary-bg: 236, 244, 236;
     --secondary-bg:78, 135, 78;
     --hover-bg: 0, 128, 0; /*default green*/
@@ -10,6 +12,36 @@
     --sec-text: white;
 
     --radius: 5%;
+}
+.dark-mode {
+    color-scheme: dark;
+
+    --primary-bg: 32, 37, 34;
+    --secondary-bg: 48, 58, 52;
+    --hover-bg: 0, 0, 0;
+
+    --prim-text: white;
+    --sec-text: white;
+}
+.dark-contrast-mode {
+    color-scheme: dark;
+
+    --primary-bg: 0, 0, 0;
+    --secondary-bg: 0, 0, 0;
+    --hover-bg: 238, 0, 0;
+
+    --prim-text: white;
+    --sec-text: white;
+}
+.light-contrast-mode {
+    color-scheme: light;
+
+    --secondary-bg: 255, 255, 255;
+    --primary-bg: 255, 255, 255;
+    --hover-bg: 128, 0, 128;
+
+    --prim-text: black;
+    --sec-text: black;
 }
 
 
@@ -78,7 +110,7 @@ h5 {
     top: 0;
 
     color: var(--sec-text);
-    border-bottom: .05vw solid rgb(var(--primary-bg));
+    border-bottom: .05vw solid var(--prim-text);
 
     z-index: 1;
 
