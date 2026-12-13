@@ -17,7 +17,7 @@
             "topic": "Block 1.1: Computer Organisation",
             "description": [
                 "A java program which reports on the hardware of a Linux machine. It can report either as text in the console, a .txt file, or a webpage.",
-                "I handled the CPU and PCI classes, as well as the code for the webpage display. The CPU and PCI classes used java I already understood, but for the webpage export I had to learn how to export to json using a Makefile, then fetch and use that json using Javascript. I'm glad I took on the export, because knowing how to work with json has saved me a lot of time filiing out this portfolio.",
+                "I handled the CPU and PCI classes, as well as the code for the webpage display. The CPU and PCI classes used java I already understood, but for the webpage export I had to learn how to export to json using a Makefile, then fetch and use that json using Javascript. I'm glad I took on the export, because knowing how to work with json has saved me a lot of time filling out this portfolio.",
                 "Given more time, I would have liked to have done a bit more with the project. It would have been nice to have examined how threading affected CPU and memory usage, for example."
             ],
             "image": "../assets/images/Developed/computer.png"
