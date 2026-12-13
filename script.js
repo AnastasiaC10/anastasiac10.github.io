@@ -1,5 +1,11 @@
-//make sure that any animations can be disable for reduced motion!
+/*themes*/
+function updateTheme() {
+    let themesSelect = document.getElementById("themesMenu");
+    let theme = themesSelect.value;
+    document.getElementsByTagName("body")[0].className = theme;
+}
 
+/*smiley face*/
 function changeIcon() {
     icon = document.getElementById("navIcon");
     let pos1 = ":)";
@@ -8,7 +14,7 @@ function changeIcon() {
     icon.innerText = icon.innerText == pos1 ? pos2 : pos1;
 }
 
-//learn from others section: pop out info
+/*grids, what's next section: pop out info*/
 function openModal(modalID) {
     // Get the modal
     var modal = document.getElementById(modalID);

@@ -6,7 +6,7 @@
     <link rel="icon" type="image/x-icon" href="./assets/images/favicon.ico?">
 </head>
 
-<body class="light-contrast-mode">
+<body class="-mode">
     <div class="navbar">
         <!--pretty navbar - icon in the left corner-->
         <div>
@@ -21,9 +21,13 @@
             <li><a href="#developed">Projects</a></li> <!--15%-->
             <li><a href="#where-next">The Future</a></li> <!--10%-->
         </ul>
-        <div class="themesIcon">
-            <a onclick="" href="">Themes</a>
-        </div>
+        <label for="themesMenu" class="themesIcon">Theme:</label>
+        <select id="themesMenu" onchange="updateTheme()">
+            <option value="green-mode">Green</option>
+            <option value="dark-mode">Dark</option>
+            <option value="dark-contrast-mode">Dark (High Contrast)</option>
+            <option value="light-contrast-mode">Light (High Contrast)</option>
+        </select>
     </div>
     
     <div class="sections">
