@@ -55,7 +55,6 @@
         display: initial;
     }
 }
-
 [data-theme="dark-mode"] {
     color-scheme: dark;
 
@@ -138,10 +137,8 @@ ol {
 }
 
 a {
-    /* text-decoration: none; */
     color: var(--sec-text);
 }
-
 #navIcon, .navlinks a, #contact a, #resources a, .talk-desc h4 a {
     text-decoration: none;
 }
@@ -256,6 +253,14 @@ ul.navlinks li a {
 
 #footer #resources {
     width: 40vw;
+}
+
+#footer #declaration {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+
+    width: 20vw;
 }
 
 /* general section rules */
