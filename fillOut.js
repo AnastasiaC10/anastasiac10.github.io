@@ -1,4 +1,29 @@
+chooseTheme();
+
 loadData();
+
+function chooseTheme() {
+    let themeSelect = document.getElementById("themesMenu");
+    let theme = "green-mode";
+    console.log(localStorage.getItem("theme"));
+    console.log(window.matchMedia("(prefers-color-scheme: dark)").matches)
+
+    if (localStorage.getItem("theme")) {
+        theme = localStorage.getItem("theme");
+    } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+        //OS theme setting detected as dark
+        console.log("dark");
+        theme = "dark-mode";
+    }
+
+    //set document with a `data-theme` attribute
+    if (theme != null) {
+        document.documentElement.setAttribute("data-theme", theme);
+        localStorage.setItem("theme", theme);
+
+        themeSelect.value = theme;
+    }   
+}
 
 async function loadData() {
     let talksData = {};
@@ -274,7 +299,6 @@ function fillOutResources(resourceData) {
             </div>
         `;
 
-        console.log(i);
         let modal = document.createElement("div");
         modal.className = "modal";
         modal.id = "resource"+(i+1);

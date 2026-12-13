@@ -6,7 +6,9 @@
     <link rel="icon" type="image/x-icon" href="./assets/images/favicon.ico?">
 </head>
 
-<body>
+<!--TO-DO: make images change with theme-->
+
+<body id="body">
     <div class="navbar">
         <!--pretty navbar - icon in the left corner-->
         <div>
@@ -21,8 +23,16 @@
             <li><a href="#developed">Projects</a></li> <!--15%-->
             <li><a href="#where-next">The Future</a></li> <!--10%-->
         </ul>
-        <div class="themesIcon">
-            <a onclick="" href="">Themes</a>
+        <div class="themesMenu">
+            <label for="themesMenu">Theme:</label>
+            <select id="themesMenu" onchange="updateTheme()">
+                <option value="green-mode">Green</option>
+                <option value="yellow-mode">Yellow</option>
+                <option value="purple-mode">Purple</option>
+                <option value="dark-mode">Dark</option>
+                <option value="dark-contrast-mode">Dark (High Contrast)</option>
+                <option value="light-contrast-mode">Light (High Contrast)</option>
+            </select>
         </div>
     </div>
     
@@ -42,10 +52,10 @@
             </div>
             <div id="contact" class="content">
                 <ul>
-                    <li><img class="icon" src="./assets/images/emaillogowhite.png"><a target="_blank" href="mailto:26442353@studentmail.ul.ie">Email</a></li>
-                    <li><img class="icon" src="./assets/images/linkedinlogowhite.png"><a target="_blank" href="https://www.linkedin.com/in/anastasia-currie/">LinkedIn</a></li>
-                    <li><img class="icon" src="./assets/images/githublogowhite.webp"><a target="_blank" href="https://github.com/AnastasiaC10">GitHub</a></li>
-                    <li><img class="icon" src="./assets/images/documentlogowhite.png"><a target="_blank" href="./assets/CV-Anastasia-Currie.pdf" download="./CV-Anastasia-Currie.pdf">CV</a></li>
+                    <li><img class="icon" src="./assets/images/emaillogowhite.png"><img class="icon-dark" src="./assets/images/emaillogoblack.webp"><a target="_blank" href="mailto:26442353@studentmail.ul.ie">Email</a></li>
+                    <li><img class="icon" src="./assets/images/linkedinlogowhite.png"><img class="icon-dark" src="./assets/images/linkedinlogoblack.png"><a target="_blank" href="https://www.linkedin.com/in/anastasia-currie/">LinkedIn</a></li>
+                    <li><img class="icon" src="./assets/images/githublogowhite.webp"><img class="icon-dark" src="./assets/images/githublogoblack.png"><a target="_blank" href="https://github.com/AnastasiaC10">GitHub</a></li>
+                    <li><img class="icon" src="./assets/images/documentlogowhite.png"><img class="icon-dark" src="./assets/images/documentlogoblack.png"><a target="_blank" href="./assets/CV-Anastasia-Currie.pdf" download="./CV-Anastasia-Currie.pdf">CV</a></li>
                 </ul>
             </div>
             <!--
@@ -418,6 +428,7 @@
             <li><a target="_blank" href="https://www.codegenes.net/blog/how-to-fix-a-footer-overlapping-content/#why-do-footers-overlap-content-common-causes">Footer Debug from CodeGenes</a></li>
             <li><a target="_blank" href="https://www.w3schools.com">W3 Schools</a></li>
             <li><a target="_blank" href="https://www.geeksforgeeks.org">Geeks for Geeks</a></li>
+            <li><a target="_blank" href="https://stackoverflow.com/questions/56300132/how-to-override-css-prefers-color-scheme-setting">Help with themes from Stack Overflow</a></li>
         </ul>
     </div>
 
