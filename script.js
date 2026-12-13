@@ -2,7 +2,9 @@
 function updateTheme() {
     let themesSelect = document.getElementById("themesMenu");
     let theme = themesSelect.value;
-    document.getElementsByTagName("body")[0].className = theme;
+
+    localStorage.setItem("theme", theme);
+    document.documentElement.setAttribute("data-theme", theme);
 }
 
 /*smiley face*/

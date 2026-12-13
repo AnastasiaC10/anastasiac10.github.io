@@ -6,7 +6,7 @@
     <link rel="icon" type="image/x-icon" href="./assets/images/favicon.ico?">
 </head>
 
-<body class="-mode">
+<body id="body">
     <div class="navbar">
         <!--pretty navbar - icon in the left corner-->
         <div>
@@ -24,7 +24,9 @@
         <div class="themesMenu">
             <label for="themesMenu">Theme:</label>
             <select id="themesMenu" onchange="updateTheme()">
-                <option value="green-mode">Green</option>
+                <option value="">Green</option>
+                <option value="yellow-mode">Yellow</option>
+                <option value="purple-mode">Purple</option>
                 <option value="dark-mode">Dark</option>
                 <option value="dark-contrast-mode">Dark (High Contrast)</option>
                 <option value="light-contrast-mode">Light (High Contrast)</option>
@@ -424,6 +426,7 @@
             <li><a target="_blank" href="https://www.codegenes.net/blog/how-to-fix-a-footer-overlapping-content/#why-do-footers-overlap-content-common-causes">Footer Debug from CodeGenes</a></li>
             <li><a target="_blank" href="https://www.w3schools.com">W3 Schools</a></li>
             <li><a target="_blank" href="https://www.geeksforgeeks.org">Geeks for Geeks</a></li>
+            <li><a target="_blank" href="https://stackoverflow.com/questions/56300132/how-to-override-css-prefers-color-scheme-setting">Help with themes from Stack Overflow</a></li>
         </ul>
     </div>
 
