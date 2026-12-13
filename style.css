@@ -1,7 +1,7 @@
 /*!all colours must be ok for colourblindness and/or have more accessible options clearly available!*/
 
 /*variables*/
-:root { /*default theme: green*/
+:root, [data-theme="green-mode"] { /*default theme: green*/
     color-scheme: light;
 
     --primary-bg: 236, 244, 236;
@@ -12,6 +12,13 @@
     --sec-text: white;
 
     --radius: 5%;
+
+    .icon-dark {
+        display: none;
+    }
+    .icon {
+        display: initial;
+    }
 }
 [data-theme="yellow-mode"] {
     color-scheme: light;
@@ -22,6 +29,13 @@
 
     --prim-text: black;
     --sec-text: black;
+
+    .icon {
+        display: none;
+    }
+    .icon-dark {
+        display: initial;
+    }
 }
 [data-theme="purple-mode"] {
     color-scheme: dark;
@@ -33,6 +47,13 @@
 
     --prim-text: white;
     --sec-text: white;
+
+    .icon-dark {
+        display: none;
+    }
+    .icon {
+        display: initial;
+    }
 }
 
 [data-theme="dark-mode"] {
@@ -44,6 +65,13 @@
 
     --prim-text: white;
     --sec-text: white;
+
+    .icon-dark {
+        display: none;
+    }
+    .icon {
+        display: initial;
+    }
 }
 [data-theme="dark-contrast-mode"] {
     color-scheme: dark;
@@ -54,6 +82,13 @@
 
     --prim-text: white;
     --sec-text: white;
+
+    .icon-dark {
+        display: none;
+    }
+    .icon {
+        display: initial;
+    }
 }
 [data-theme="light-contrast-mode"] {
     color-scheme: light;
@@ -64,6 +99,13 @@
 
     --prim-text: black;
     --sec-text: black;
+
+    .icon {
+        display: none;
+    }
+    .icon-dark {
+        display: initial;
+    }
 }
 
 
@@ -114,7 +156,7 @@ h5 {
     font-style: italic;
 }
 
-.icon {
+.icon, .icon-dark {
     width: 1.5vw;
     height: 1.5vw;
     padding: .3vw;

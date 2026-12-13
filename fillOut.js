@@ -4,7 +4,7 @@ loadData();
 
 function chooseTheme() {
     let themeSelect = document.getElementById("themesMenu");
-    let theme = "";
+    let theme = "green-mode";
     console.log(localStorage.getItem("theme"));
     console.log(window.matchMedia("(prefers-color-scheme: dark)").matches)
 
