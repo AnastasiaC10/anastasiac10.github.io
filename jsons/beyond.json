@@ -12,25 +12,28 @@
         {
             "name": "Gaisce: The President's Award",
             "link": "https://gaisce.ie/",
-            "topic": "Bronze, Silver and Gold",
+            "topic": "Bronze, Silver, Gold, IGG Contact Person",
             "description": [
                 "I completed my Bronze and Silver Gaisce, and I'm currently working on my Gold Gaisce. The bronze took just over a year to complete, the silver took two, and the gold should take about the same. I'm just over a year into my gold now, and about 2/3 of the way through it.",
-                "Doing Gaisce gave me an oppurtunity not only to get involved in my local community, but also to improve my skills in areas I'm passionate about like programming, writing, and craft."
+                "Doing Gaisce gave me an oppurtunity not only to get involved in my local community, but also to improve my skills in areas I'm passionate about like programming, writing, and craft.",
+                "I'm also an IGG West and Central Midlands Gaisce Contact Person. I answer queries from other guides in the WCM region, follow up with participants, and update the IGG Gaisce PAL. This has really made me understand how much work goes into running Gaisce."
             ],
             "image": "../assets/images/Beyond/silver-gaisce.jpeg"
         },
         {
             "name": "Irish Girl Guides",
             "link": "https://irishgirlguides.ie",
-            "topic": "Member, Leader-in-training",
+            "topic": "Member, Leader-in-training, NYAC",
             "description": [
-                "I volunteer with a local Ladybird* unit every Friday, I'm secretary of my Senior Branch** unit, and I'm currently training as an Assitant Leader. Once I've had my Assistant Leader Warrant for a year, I can qualify as a full leader.",
-                "Without me and the other leader-in-training, the Ladybirds wouldn't have enough leaders to run meetings, and would have to shut down. Knowing how much of an impact my volunteering has on the girls in the unit really encourages me to stay involved.",
+                "I volunteer with a local Ladybird* unit every Friday, where I'm training to be an assitant leader, I'm secretary of my Senior Branch^ unit, and I'm a member of the IGG National Youth Advisory Council (NYAC).",
+                "Without me and the other leader-in-training, the Ladybirds wouldn't have enough leaders to run meetings, and would have to shut down. Knowing how much of an impact my volunteering has on the girls in the unit really encourages me to stay involved. I plan to continue with my training and go for my full leader warrant next year.",
+                "As secretary for my Senior Branch unit, I take notes, send emails, and help the chairperson and leaders organise meetings, events and fundraising. While the job is sometimes tedious, keeping people organised is actually something I really enjoy.",
+                "As a member of NYAC, I bring youth members' opinions to the board. We meet around once a month to discuss any issues or concerns we have and to make suggestions for new content or events in the Senior Branch program.",
                 "My involvement with IGG has taught me a lot over the years, but I the biggest lesson is how to get along with people different to you. There's such a diverse array of girls involved in guiding, so it's a really important skill to have."
             ],
             "footnotes": [
                 "*ages 5-7",
-                "**ages 14-30"
+                "^ages 14-30"
             ],
             "image": "../assets/images/Beyond/guides-group.jpeg"
         },
